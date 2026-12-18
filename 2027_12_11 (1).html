@@ -1,0 +1,2283 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 越峇雙城之旅｜12天11夜行程手冊</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            surface: '#FFFFFF',
+            forest: '#1E3A2F',
+            'forest-light': '#E9EFEA',
+            terracotta: '#C86D51',
+            'terracotta-light': '#F9EEEA',
+            sand: '#E8E2D6',
+            ink: '#22211F',
+            muted: '#6B655E',
+            gold: '#B8893D',
+            'gold-light': '#FBF4E6'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['"Playfair Display"', '"Noto Sans TC"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #22211F;
+      font-family: "Noto Sans TC", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .editorial-shadow { box-shadow: 0 10px 30px rgba(30, 58, 47, 0.06); }
+    .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .card-hover:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(30, 58, 47, 0.09); }
+    .tab-pane { display: none; animation: fadeIn 0.22s ease; }
+    .tab-pane.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .lightbox-backdrop {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(18, 28, 24, 0.88);
+      backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center;
+      padding: 1rem;
+    }
+    .lightbox-backdrop.open { display: flex; }
+  </style>
+</head>
+<body class="min-h-screen pb-20">
+
+  <!-- Passcode Lock Screen -->
+  <div id="lockScreen" class="fixed inset-0 z-[200] bg-forest text-cream flex items-center justify-center p-4">
+    <div class="w-full max-w-sm bg-white text-ink rounded-3xl p-7 shadow-2xl border border-sand text-center">
+      <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-forest-light text-forest flex items-center justify-center text-2xl">🔒</div>
+      <h2 class="font-serif text-2xl font-bold text-forest mb-1">越峇雙城之旅</h2>
+      <p class="text-xs text-muted mb-5">顧 ＆ 陳 專屬行程手冊・請輸入通行密碼</p>
+      <form id="lockForm" class="space-y-3">
+        <input id="lockInput" type="password" inputmode="numeric" placeholder="請輸入通行密碼" required class="w-full px-4 py-3 rounded-xl border border-sand bg-cream text-center text-base font-bold tracking-widest focus:outline-none focus:border-forest" />
+        <p id="lockError" class="text-xs text-terracotta font-semibold hidden">密碼錯誤，請再試一次</p>
+        <button type="submit" class="w-full py-3 rounded-xl bg-forest text-white text-sm font-semibold hover:opacity-90 transition">解鎖進入</button>
+      </form>
+      <p class="text-[11px] text-muted mt-4">解鎖後此裝置會自動記住登入狀態</p>
+    </div>
+  </div>
+
+  <!-- Editorial Hero Header -->
+  <header class="relative bg-forest text-cream overflow-hidden">
+    <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,#C86D51,transparent_55%)]"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm tracking-widest uppercase mb-4">
+        <span>2027.01.24 – 02.04</span>
+        <span class="opacity-60">•</span>
+        <span>12 天 11 夜</span>
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-wide mb-3">
+        越峇雙城之旅
+      </h1>
+      <p class="text-cream/80 text-sm sm:text-base max-w-xl mx-auto">
+        胡志明市 × 峇里島 × 東爪哇伊真火山 — 度假編輯風互動行程手冊
+      </p>
+    </div>
+  </header>
+
+  <!-- Sticky Top Navigation (7 Main Tabs) -->
+  <nav class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-sand" aria-label="主導覽列">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex gap-2 overflow-x-auto no-scrollbar">
+      <button type="button" class="main-tab shrink-0 px-4 py-2 rounded-full text-sm font-semibold border border-sand bg-white text-ink transition active-tab" data-tab="itinerary">📅 每日行程</button>
+      <button type="button" class="main-tab shrink-0 px-4 py-2 rounded-full text-sm font-semibold border border-sand bg-white text-ink transition" data-tab="flights">✈️ 航班住宿</button>
+      <button type="button" class="main-tab shrink-0 px-4 py-2 rounded-full text-sm font-semibold border border-sand bg-white text-ink transition" data-tab="reminders">⏰ 行前提醒</button>
+      <button type="button" class="main-tab shrink-0 px-4 py-2 rounded-full text-sm font-semibold border border-sand bg-white text-ink transition" data-tab="venues">🛍️ 備選店家</button>
+      <button type="button" class="main-tab shrink-0 px-4 py-2 rounded-full text-sm font-semibold border border-sand bg-white text-ink transition" data-tab="guide">📖 攻略＆避雷</button>
+      <button type="button" class="main-tab shrink-0 px-4 py-2 rounded-full text-sm font-semibold border border-sand bg-white text-ink transition" data-tab="expenses">💰 旅費記帳</button>
+      <button type="button" class="main-tab shrink-0 px-4 py-2 rounded-full text-sm font-semibold border border-sand bg-white text-ink transition" data-tab="checklist">🧳 打包清單</button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8">
+
+    <!-- TAB 1: DAILY ITINERARY -->
+    <section id="tab-itinerary" class="tab-pane active">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">每日行程規劃</h2>
+          <p class="text-sm text-muted mt-1">點擊日期快速切換單日視圖，點擊照片可放大檢視</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" id="toggleEditModeBtn" class="px-3.5 py-2 rounded-xl border border-terracotta/40 bg-terracotta-light text-sm font-semibold text-terracotta hover:bg-terracotta hover:text-white transition">✏️ 編輯模式：關</button>
+          <button type="button" id="exportDataBtn" class="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-medium text-forest hover:bg-forest-light transition" title="下載目前所有行程與記帳的 JSON 備份">📤 匯出備份</button>
+          <label class="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-medium text-forest hover:bg-forest-light transition cursor-pointer">
+            📥 匯入還原
+            <input type="file" id="importDataInput" accept=".json" class="hidden" />
+          </label>
+          <button type="button" id="prevDayBtn" class="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-medium text-forest hover:bg-forest-light transition disabled:opacity-40">← 上一天</button>
+          <button type="button" id="nextDayBtn" class="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-medium text-forest hover:bg-forest-light transition disabled:opacity-40">下一天 →</button>
+        </div>
+      </div>
+
+      <!-- Edit Mode Helper Banner -->
+      <div id="editModeBanner" class="hidden mb-4 p-3.5 rounded-2xl bg-terracotta-light border border-terracotta/30 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-terracotta">
+        <span>✏️ <strong>編輯模式已開啟：</strong>您現在可以直接新增、修改或刪除每一天的行程項目，變更會自動儲存在您的瀏覽器中。</span>
+        <button type="button" id="resetItineraryBtn" class="px-3 py-1 rounded-full bg-white border border-terracotta/30 text-terracotta font-semibold hover:bg-terracotta hover:text-white transition">↺ 還原預設行程</button>
+      </div>
+
+      <!-- Daily Pill Tabs -->
+      <div id="dayPills" class="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-5 border-b border-sand"></div>
+
+      <!-- Itinerary Cards Container -->
+      <div id="itineraryContainer" class="space-y-6"></div>
+    </section>
+
+    <!-- TAB 2: FLIGHTS & HOTELS -->
+    <section id="tab-flights" class="tab-pane">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-2">航班資訊（越南航空）</h2>
+      <p class="text-sm text-muted mb-5">四段航程皆由越南航空執飛，1/24 去程行李直掛峇里島</p>
+      <div id="flightsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10"></div>
+
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-2">精選住宿總覽（7 間）</h2>
+      <p class="text-sm text-muted mb-5">橫跨胡志明市、庫塔、烏布、金塔瑪尼、伊真火山與沙努爾</p>
+      <div id="hotelsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- TAB 3: PRE-TRIP REMINDERS -->
+    <section id="tab-reminders" class="tab-pane">
+      <!-- Countdown Banner -->
+      <div class="bg-forest text-cream rounded-2xl p-6 sm:p-8 editorial-shadow flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-terracotta text-white text-xs font-semibold tracking-wider mb-2">出發倒數</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold">2027 年 1 月 24 日（日）出發</h2>
+          <p class="text-cream/80 text-sm mt-1">請依時程完成越南電子簽證、印尼 e-VOA、保險與熱門餐廳預約</p>
+        </div>
+        <div class="bg-white/10 border border-white/20 rounded-2xl px-6 py-4 text-center min-w-[140px]">
+          <div id="countdownDays" class="font-serif text-4xl font-bold">--</div>
+          <div id="countdownLabel" class="text-xs text-cream/80 mt-1">天後啟程</div>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="bg-white rounded-2xl border border-sand p-5 editorial-shadow mb-6">
+        <div class="flex items-center justify-between text-sm font-semibold mb-2">
+          <span class="text-forest">行前任務完成進度</span>
+          <span id="reminderProgressText" class="text-terracotta">0 / 0 (0%)</span>
+        </div>
+        <div class="w-full h-3 rounded-full bg-forest-light overflow-hidden">
+          <div id="reminderProgressBar" class="h-full bg-terracotta rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Add Custom Reminder -->
+      <form id="reminderForm" class="bg-white rounded-2xl border border-sand p-4 editorial-shadow mb-6 flex flex-col sm:flex-row gap-3">
+        <input id="remDateInput" type="text" placeholder="目標日期（例：2027/01/15）" class="sm:w-48 px-4 py-2.5 rounded-xl border border-sand bg-cream text-sm focus:outline-none focus:border-forest" />
+        <input id="remTextInput" type="text" placeholder="新增自訂行前提醒..." required class="flex-1 px-4 py-2.5 rounded-xl border border-sand bg-cream text-sm focus:outline-none focus:border-forest" />
+        <button type="submit" class="px-5 py-2.5 rounded-xl bg-forest text-white text-sm font-semibold hover:opacity-90 transition shrink-0">＋ 新增提醒</button>
+      </form>
+
+      <div id="remindersList" class="space-y-3"></div>
+    </section>
+
+    <!-- TAB 4: WISHLIST / ALTERNATIVE SPOTS -->
+    <section id="tab-venues" class="tab-pane">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">雙城備選＆精選店家</h2>
+          <p class="text-sm text-muted mt-1">統一整合胡志明市與峇里島的精選店家，可切換城市並加入考慮清單</p>
+        </div>
+        <div id="wishlistCounter" class="inline-flex items-center px-4 py-2 rounded-full bg-terracotta-light text-terracotta text-sm font-bold shrink-0">
+          已加入考慮：0 間
+        </div>
+      </div>
+
+      <!-- City Switcher -->
+      <div class="flex gap-2 mb-4">
+        <button type="button" id="venueCityHcmc" onclick="setVenueCity('HCMC')" class="px-4 py-2 rounded-full text-sm font-bold border transition bg-forest text-white border-forest">🇻🇳 胡志明市</button>
+        <button type="button" id="venueCityBali" onclick="setVenueCity('BALI')" class="px-4 py-2 rounded-full text-sm font-bold border transition bg-white text-ink border-sand hover:bg-forest-light">🏝️ 峇里島順路精選</button>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="venueFilters" class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-2"></div>
+
+      <!-- Location / Area Filter Pills -->
+      <div id="venueAreaFilters" class="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-5 border-b border-sand"></div>
+
+      <!-- Venue Cards Grid -->
+      <div id="venuesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- TAB 5: HCMC GUIDE & BALI SHOPPING -->
+    <section id="tab-guide" class="tab-pane">
+      <!-- BALI SHOPPING LIST SECTION -->
+      <div class="mb-10">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-terracotta text-white text-xs font-semibold tracking-wider mb-2">BALI SHOPPING</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">🏝️ 峇里島必買＆購物清單</h2>
+            <p class="text-sm text-muted mt-1">已為每樣商品標註「哪一天買得到、建議購買地點與順路時段」，可自由勾選已購入</p>
+          </div>
+          <span id="baliShopProgress" class="inline-flex px-4 py-1.5 rounded-full bg-forest-light text-forest text-sm font-bold shrink-0">已購入 0 / 0</span>
+        </div>
+
+        <form id="baliShopForm" class="bg-white rounded-2xl border border-sand p-4 editorial-shadow mb-5 flex flex-col sm:flex-row gap-3">
+          <select id="baliShopCatInput" class="sm:w-44 px-3 py-2.5 rounded-xl border border-sand bg-cream text-sm">
+            <option value="網友大推必買">網友大推必買</option>
+            <option value="香水／香氛線香">香水／香氛線香</option>
+            <option value="咖啡豆／茶">咖啡豆／茶</option>
+            <option value="香料／零食醬料">香料／零食醬料</option>
+            <option value="服飾／編織包">服飾／編織包</option>
+          </select>
+          <input id="baliShopTextInput" type="text" placeholder="新增想買的峇里島好物（例：某某品牌防曬、藤編包）..." required class="flex-1 px-4 py-2.5 rounded-xl border border-sand bg-cream text-sm focus:outline-none focus:border-forest" />
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-terracotta text-white text-sm font-semibold hover:opacity-90 transition shrink-0">＋ 新增</button>
+        </form>
+
+        <div id="baliShoppingContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6"></div>
+
+        <div class="bg-forest-light/60 border border-forest/15 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+          <span class="font-bold text-forest">🛍️ 想看峇里島順路必逛的運動服飾、女裝、泳衣、包包店？已移至「備選店家」分頁！</span>
+          <button type="button" onclick="switchTab('venues'); setVenueCity('BALI');" class="px-3.5 py-1.5 rounded-full bg-forest text-white text-xs font-semibold hover:opacity-90 transition shrink-0">前往查看 →</button>
+        </div>
+      </div>
+
+      <hr class="border-sand mb-8" />
+
+      <!-- HO CHI MINH CITY SHOPPING LIST SECTION (Unified style with Bali) -->
+      <div class="mb-10">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-forest text-white text-xs font-semibold tracking-wider mb-2">HCMC SHOPPING</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">🇻🇳 胡志明市必買＆購物清單</h2>
+            <p class="text-sm text-muted mt-1">整合必買零食、咖啡與 24H 藥局 Pharmacity 藥妝，可自由勾選已購入</p>
+          </div>
+          <span id="hcmcShopProgress" class="inline-flex px-4 py-1.5 rounded-full bg-forest-light text-forest text-sm font-bold shrink-0">已購入 0 / 0</span>
+        </div>
+
+        <form id="hcmcShopForm" class="bg-white rounded-2xl border border-sand p-4 editorial-shadow mb-5 flex flex-col sm:flex-row gap-3">
+          <select id="hcmcShopCatInput" class="sm:w-44 px-3 py-2.5 rounded-xl border border-sand bg-cream text-sm">
+            <option value="必買零食伴手禮">必買零食伴手禮</option>
+            <option value="藥妝＆日用品">藥妝＆日用品</option>
+            <option value="咖啡／飲品">咖啡／飲品</option>
+            <option value="其他好物">其他好物</option>
+          </select>
+          <input id="hcmcShopTextInput" type="text" placeholder="新增想買的胡志明市好物（例：越南腰果、滴滴壺）..." required class="flex-1 px-4 py-2.5 rounded-xl border border-sand bg-cream text-sm focus:outline-none focus:border-forest" />
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-terracotta text-white text-sm font-semibold hover:opacity-90 transition shrink-0">＋ 新增</button>
+        </form>
+
+        <div id="hcmcShoppingContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"></div>
+
+        <div class="bg-forest-light/70 border border-forest/15 rounded-2xl p-4 flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+          <span class="font-bold text-forest mr-1">💊 24H 連鎖藥局 Pharmacity 推薦分店：</span>
+          <a href="https://www.google.com/maps/search/?api=1&query=Pharmacity+97+Hai+B%C3%A0+Tr%C6%B0ng+Ho+Chi+Minh" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-white border border-sand text-forest text-xs font-semibold hover:bg-forest hover:text-white transition">📍 97 Hai Bà Trưng (24H)</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Pharmacity+325+Ph%E1%BA%A1m+Ng%C5%A9+L%C3%A3o+Ho+Chi+Minh" target="_blank" rel="noopener" class="px-3 py-1 rounded-full bg-white border border-sand text-forest text-xs font-semibold hover:bg-forest hover:text-white transition">📍 325-327 Phạm Ngũ Lão (24H)</a>
+        </div>
+      </div>
+
+      <hr class="border-sand mb-8" />
+
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-2">胡志明市攻略＆避雷指南</h2>
+      <p class="text-sm text-muted mb-6">整理自《胡志明市旅遊攻略.pdf》（查詢基準：2026/12/17；越南新年為 2027/02/06，前後營業時間請再以地圖確認）</p>
+
+      <!-- 4 Fact-Check Alerts -->
+      <div class="bg-terracotta-light border border-terracotta/30 rounded-2xl p-5 sm:p-6 mb-6 editorial-shadow">
+        <h3 class="font-serif text-lg sm:text-xl font-bold text-terracotta mb-3 flex items-center gap-2">
+          <span>⚠️</span> 查證後與影片說法不同的 4 件事
+        </h3>
+        <ol class="space-y-2.5 text-sm text-ink list-decimal list-inside">
+          <li><strong>換錢銀樓 Xuân Hùng：</strong>地圖同名店家地址為 <span class="font-mono text-xs bg-white px-1.5 py-0.5 rounded">1390-1392 Lê Thánh Tôn</span>（北門），評價兩極（2.3 星）。越南 <strong>第 340/2025 號法令</strong>（2026/02/09 施行）規定，個人於無執照店家換匯最高可罰 1,000 萬～2,000 萬越南盾，建議優先至銀行或確認有外幣兌換證書及收據。</li>
+          <li><strong>Bếp Cuốn &amp; Quán Nem：</strong>影片稱米其林推薦，但目前<strong>不在</strong>米其林指南胡志明市名單（78 家）上（Bếp Cuốn 入選的是峴港店）。</li>
+          <li><strong>服飾店 Sohee：</strong>目前找不到可確認的分店；地圖搜尋出現的 <em>SoHee Wedding</em> 是婚紗攝影公司。建議至 THE C.I.U（104 號）附近現場找看看。</li>
+          <li><strong>pushpush 位置更正：</strong>不在第三郡 Trần Quang Diệu 逛街主街上，而是在<strong>粉紅教堂附近</strong>（20 Nguyễn Văn Nguyễn, Tân Định），建議排在 Day 10。</li>
+        </ol>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+        <!-- Dining Etiquette & Vietnamese -->
+        <div class="bg-white rounded-2xl border border-sand p-5 editorial-shadow md:col-span-2">
+          <h3 class="font-serif text-lg font-bold text-forest mb-3">🍜 餐桌避雷＆實用越語</h3>
+          <div class="space-y-3 text-sm">
+            <div class="p-3 rounded-xl bg-gold-light border border-gold/25">
+              <div class="font-semibold text-ink mb-1">會另外計費的東西（各約 NT$3–6）</div>
+              <p class="text-muted">濕紙巾、油條、入座就送上的冰茶（trà đá）通常需另計費，不使用可請店員收走。</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3 rounded-xl bg-cream border border-sand text-center">
+                <div class="font-serif text-lg font-bold text-forest">Ít đá</div>
+                <div class="text-xs text-muted mt-0.5">少冰</div>
+              </div>
+              <div class="p-3 rounded-xl bg-cream border border-sand text-center">
+                <div class="font-serif text-lg font-bold text-forest">Không đá</div>
+                <div class="text-xs text-muted mt-0.5">去冰</div>
+              </div>
+            </div>
+            <div>
+              <div class="font-semibold text-ink mb-1">河粉菜盤怎麼吃？</div>
+              <p class="text-muted">趁湯熱依喜好加入：豆芽菜、萊姆、青辣椒、刺芫荽、薄荷、越南九層塔。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Area Routing Cards -->
+      <h3 class="font-serif text-xl font-bold text-forest mb-3">🗺️ 5 大區域順路動線</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs font-bold text-terracotta mb-1">ZONE 01｜濱城市場周邊</div>
+          <p class="text-sm text-ink font-medium mb-1">Pizza 4P's 濱城店、Bếp Mẹ Ỉn 黎聖宗店、Little Hanoi、KATINAT</p>
+          <p class="text-xs text-muted">前兩間距市場 150 公尺內，Little Hanoi 約 400 公尺。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs font-bold text-terracotta mb-1">ZONE 02｜阮惠步行街</div>
+          <p class="text-sm text-ink font-medium mb-1">DASPACE、咖啡公寓、KATINAT 同起街店、Pharmacity</p>
+          <p class="text-xs text-muted">DASPACE 與 KATINAT 皆在咖啡公寓 150 公尺內，晚上可看亮燈。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs font-bold text-terracotta mb-1">ZONE 03｜粉紅教堂與新定</div>
+          <p class="text-sm text-ink font-medium mb-1">Bánh Xèo 46A、pushpush、Bánh Canh Cua 87、Cháo Xưa 29</p>
+          <p class="text-xs text-muted">都在教堂 1 公里內。煎餅店 13:50–16:00 午休，建議先吃再逛。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs font-bold text-terracotta mb-1">ZONE 04｜Trần Quang Diệu 街</div>
+          <p class="text-sm text-ink font-medium mb-1">bunny hills、LANE CI、Miều、THE C.I.U、Bống、Naga shoes、thekat.shop</p>
+          <p class="text-xs text-muted">頭尾僅約 250 公尺；最晚開 / 最早關皆為 bunny hills (10:30–21:00)。</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs font-bold text-terracotta mb-1">ZONE 05｜舊第三郡南側</div>
+          <p class="text-sm text-ink font-medium mb-1">Phúc Hải、thekat.shop 阮廷炤店、Phở Chua Thành、LSOUL</p>
+          <p class="text-xs text-muted">皆在 Phúc Hải 750 公尺內；Phở Chua Thành 11:00 開始營業。</p>
+        </div>
+        <div class="bg-forest text-cream rounded-2xl p-4 editorial-shadow">
+          <div class="text-xs font-bold text-terracotta mb-1">BUDGET｜四天三夜小資參考</div>
+          <div class="font-serif text-2xl font-bold mb-1">NT$ 17,078</div>
+          <p class="text-xs text-cream/80">機票 NT$8,300｜住宿三晚 NT$2,814｜奧黛寫真 NT$2,350｜餐飲＋按摩美甲＋Grab NT$3,614（不含購物）</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: EXPENSE TRACKER -->
+    <section id="tab-expenses" class="tab-pane">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">旅費記帳本</h2>
+          <p class="text-sm text-muted mt-1">支援 TWD / VND / IDR 多幣別自動換算，資料儲存在您的瀏覽器</p>
+        </div>
+        <button type="button" id="copyExpensesBtn" class="px-4 py-2 rounded-xl bg-forest text-white text-sm font-semibold hover:opacity-90 transition shrink-0">📋 複製摘要到 LINE</button>
+      </div>
+
+      <!-- Rolling Live Exchange Rate Bar -->
+      <div class="bg-gold-light border border-gold/30 rounded-2xl p-4 mb-5 flex flex-wrap items-center gap-3 text-sm">
+        <span class="font-semibold text-ink">💱 匯率換算：</span>
+        <label class="inline-flex items-center gap-1.5 font-medium">
+          1 <span class="text-gold font-bold">TWD</span> = <input id="rateVndInput" type="number" step="0.01" min="1" class="w-20 px-2 py-1 rounded-lg border border-forest/40 bg-forest-light/60 text-forest text-right font-bold" /> <span class="text-forest font-bold">VND</span>
+        </label>
+        <label class="inline-flex items-center gap-1.5 font-medium">
+          1 <span class="text-gold font-bold">TWD</span> = <input id="rateIdrInput" type="number" step="0.01" min="1" class="w-20 px-2 py-1 rounded-lg border border-terracotta/40 bg-terracotta-light/60 text-terracotta text-right font-bold" /> <span class="text-terracotta font-bold">IDR</span>
+        </label>
+        <button type="button" id="refreshRatesBtn" class="px-3.5 py-1.5 rounded-full bg-forest text-white text-xs font-semibold hover:opacity-90 transition">🔄 更新即時匯率</button>
+        <span id="rateStatusBadge" class="ml-auto px-3 py-1 rounded-full bg-white text-xs font-semibold text-muted border border-sand">預設參考匯率 (2026/12/17)</span>
+      </div>
+
+      <!-- Quick Shopping Currency Converter -->
+      <div class="bg-white rounded-2xl border border-sand p-4 mb-5 editorial-shadow">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div class="flex items-center gap-2">
+            <span class="text-sm font-bold text-forest">🧮 商品即時換算小算盤</span>
+            <span class="text-xs text-muted">輸入任一欄位，其他幣別自動換算</span>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <button type="button" class="quick-calc-btn px-2.5 py-1 rounded-full bg-forest-light text-forest font-semibold hover:bg-forest hover:text-white transition" data-cur="VND" data-amt="100000">10萬 ₫</button>
+            <button type="button" class="quick-calc-btn px-2.5 py-1 rounded-full bg-forest-light text-forest font-semibold hover:bg-forest hover:text-white transition" data-cur="VND" data-amt="500000">50萬 ₫</button>
+            <button type="button" class="quick-calc-btn px-2.5 py-1 rounded-full bg-terracotta-light text-terracotta font-semibold hover:bg-terracotta hover:text-white transition" data-cur="IDR" data-amt="100000">10萬 Rp</button>
+            <button type="button" class="quick-calc-btn px-2.5 py-1 rounded-full bg-terracotta-light text-terracotta font-semibold hover:bg-terracotta hover:text-white transition" data-cur="IDR" data-amt="500000">50萬 Rp</button>
+            <button type="button" id="clearCalcBtn" class="px-2.5 py-1 rounded-full bg-cream border border-sand text-muted font-semibold hover:text-ink transition">清除</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-gold mb-1">🇹🇼 台幣 (TWD)</label>
+            <input id="calcTwd" type="number" step="any" min="0" placeholder="0" class="w-full px-3.5 py-2 rounded-xl border-2 border-gold/40 bg-gold-light/60 text-base font-bold text-gold focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-forest mb-1">🇻🇳 越南盾 (VND)</label>
+            <input id="calcVnd" type="number" step="any" min="0" placeholder="0" class="w-full px-3.5 py-2 rounded-xl border-2 border-forest/40 bg-forest-light/60 text-base font-bold text-forest focus:outline-none focus:border-forest" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-terracotta mb-1">🇮🇩 印尼盾 (IDR)</label>
+            <input id="calcIdr" type="number" step="any" min="0" placeholder="0" class="w-full px-3.5 py-2 rounded-xl border-2 border-terracotta/40 bg-terracotta-light/60 text-base font-bold text-terracotta focus:outline-none focus:border-terracotta" />
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+        <div class="bg-forest text-cream rounded-2xl p-4 editorial-shadow">
+          <div class="text-xs text-cream/75 mb-1">折合台幣總花費</div>
+          <div id="kpiTotalTwd" class="font-serif text-2xl font-bold">NT$ 0</div>
+        </div>
+        <div class="bg-forest-light/70 rounded-2xl border border-forest/30 p-4 editorial-shadow">
+          <div class="text-xs font-semibold text-forest mb-1">🇻🇳 越南盾總支出</div>
+          <div id="kpiVnd" class="font-serif text-xl font-bold text-forest">0 ₫</div>
+        </div>
+        <div class="bg-terracotta-light/70 rounded-2xl border border-terracotta/30 p-4 editorial-shadow">
+          <div class="text-xs font-semibold text-terracotta mb-1">🇮🇩 印尼盾總支出</div>
+          <div id="kpiIdr" class="font-serif text-xl font-bold text-terracotta">Rp 0</div>
+        </div>
+        <div class="bg-gold-light/80 rounded-2xl border border-gold/30 p-4 editorial-shadow">
+          <div class="text-xs font-semibold text-gold mb-1">🇹🇼 台幣直接支出</div>
+          <div id="kpiTwd" class="font-serif text-xl font-bold text-gold">NT$ 0</div>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+        <div class="bg-forest text-cream rounded-2xl p-4 editorial-shadow">
+          <div class="text-xs text-cream/75 mb-1">折合台幣總花費</div>
+          <div id="kpiTotalTwd" class="font-serif text-2xl font-bold">NT$ 0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs text-muted mb-1">越南盾總支出</div>
+          <div id="kpiVnd" class="font-serif text-xl font-bold text-ink">0 ₫</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs text-muted mb-1">印尼盾總支出</div>
+          <div id="kpiIdr" class="font-serif text-xl font-bold text-ink">Rp 0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow">
+          <div class="text-xs text-muted mb-1">台幣直接支出</div>
+          <div id="kpiTwd" class="font-serif text-xl font-bold text-ink">NT$ 0</div>
+        </div>
+      </div>
+
+      <!-- Add Expense Form -->
+      <form id="expenseForm" class="bg-white rounded-2xl border border-sand p-4 sm:p-5 editorial-shadow mb-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 items-end">
+        <div>
+          <label class="block text-xs font-semibold text-muted mb-1">日期</label>
+          <select id="expDay" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm"></select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-muted mb-1">分類</label>
+          <select id="expCat" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm">
+            <option value="餐飲">餐飲</option>
+            <option value="交通">交通</option>
+            <option value="購物">購物</option>
+            <option value="住宿">住宿</option>
+            <option value="門票">門票</option>
+            <option value="其他">其他</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-muted mb-1">幣別</label>
+          <select id="expCurrency" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm">
+            <option value="TWD">TWD 台幣</option>
+            <option value="VND">VND 越南盾</option>
+            <option value="IDR">IDR 印尼盾</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-muted mb-1">金額</label>
+          <input id="expAmount" type="number" step="any" min="0" placeholder="例：250000" required class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-muted mb-1">先墊付的人</label>
+          <select id="expPayer" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm">
+            <option value="顧">顧</option>
+            <option value="陳">陳</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-muted mb-1">如何分錢</label>
+          <select id="expSplit" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm">
+            <option value="均分">平分 (顧、陳各半)</option>
+            <option value="顧">全額算顧的</option>
+            <option value="陳">全額算陳的</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-muted mb-1">項目 / 備註</label>
+          <input id="expNote" type="text" placeholder="例：機票、晚餐、Grab" required class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" />
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-terracotta text-white text-sm font-semibold hover:opacity-90 transition">＋ 新增記帳</button>
+      </form>
+
+      <!-- Split Settlement Summary Card -->
+      <div id="splitSummaryCard" class="bg-forest-light border border-forest/20 rounded-2xl p-4 sm:p-5 mb-6 editorial-shadow">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <h3 class="font-serif text-lg font-bold text-forest flex items-center gap-2">
+            <span>🧮</span> 顧 ＆ 陳 分帳結算（折合台幣）
+          </h3>
+          <span id="settlementResultBadge" class="inline-flex px-3.5 py-1.5 rounded-full bg-forest text-white text-xs sm:text-sm font-bold">目前結清，互不相欠</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <div class="bg-white rounded-xl border border-sand p-3.5 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-ink">顧</div>
+              <div class="text-xs text-muted mt-0.5">已墊付：<span id="paidGu" class="font-semibold text-forest">NT$ 0</span></div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-muted">應負擔</div>
+              <div id="shareGu" class="font-bold text-ink">NT$ 0</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-xl border border-sand p-3.5 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-ink">陳</div>
+              <div class="text-xs text-muted mt-0.5">已墊付：<span id="paidChen" class="font-semibold text-forest">NT$ 0</span></div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-muted">應負擔</div>
+              <div id="shareChen" class="font-bold text-ink">NT$ 0</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expense Filter & Table -->
+      <div class="bg-white rounded-2xl border border-sand p-4 sm:p-5 editorial-shadow">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div id="expenseFilters" class="flex flex-wrap gap-2"></div>
+          <span id="expenseSubtotal" class="text-xs font-semibold text-muted">篩選小計：NT$ 0</span>
+        </div>
+        <div id="expensesList" class="divide-y divide-sand"></div>
+      </div>
+    </section>
+
+    <!-- TAB 7: PACKING LIST -->
+    <section id="tab-checklist" class="tab-pane">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">分類打包清單</h2>
+          <p class="text-sm text-muted mt-1">含伊真火山健行裝備與胡志明市 PDF 避雷小物提醒</p>
+        </div>
+        <span id="packingProgress" class="inline-flex px-4 py-1.5 rounded-full bg-forest-light text-forest text-sm font-bold">已完成 0 / 0</span>
+      </div>
+
+      <form id="packingForm" class="bg-white rounded-2xl border border-sand p-4 editorial-shadow mb-6 flex flex-col sm:flex-row gap-3">
+        <select id="packCatInput" class="sm:w-40 px-3 py-2.5 rounded-xl border border-sand bg-cream text-sm">
+          <option value="證件與金融">證件與金融</option>
+          <option value="火山健行裝備">火山健行裝備</option>
+          <option value="越南生活避雷">越南生活避雷</option>
+          <option value="衣物與盥洗">衣物與盥洗</option>
+          <option value="電子與其他">電子與其他</option>
+        </select>
+        <input id="packTextInput" type="text" placeholder="新增打包項目..." required class="flex-1 px-4 py-2.5 rounded-xl border border-sand bg-cream text-sm focus:outline-none focus:border-forest" />
+        <button type="submit" class="px-5 py-2.5 rounded-xl bg-forest text-white text-sm font-semibold hover:opacity-90 transition shrink-0">＋ 新增</button>
+      </form>
+
+      <div id="packingContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="圖片放大預覽">
+    <div class="relative max-w-4xl w-full flex flex-col items-center">
+      <button id="lightboxClose" type="button" class="self-end mb-3 px-4 py-1.5 rounded-full bg-white/15 text-white text-sm font-semibold hover:bg-white/25 transition">✕ 關閉</button>
+      <img id="lightboxImg" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl shadow-2xl object-contain bg-forest" />
+      <p id="lightboxCaption" class="text-cream/90 text-sm mt-3 text-center"></p>
+    </div>
+  </div>
+
+  <!-- In-Page Editor Modal -->
+  <div id="editorModal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="編輯行程">
+    <div class="bg-white rounded-3xl border border-sand p-6 w-full max-w-md shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 id="editorModalTitle" class="font-serif text-xl font-bold text-forest">編輯內容</h3>
+        <button id="editorModalClose" type="button" class="w-8 h-8 rounded-full bg-cream text-muted hover:text-ink font-bold transition">✕</button>
+      </div>
+      <form id="editorModalForm" class="space-y-3">
+        <div id="editorModalFields" class="space-y-3"></div>
+        <div class="flex justify-end gap-2 pt-3 border-t border-sand">
+          <button type="button" id="editorModalCancel" class="px-4 py-2 rounded-xl border border-sand bg-cream text-sm font-semibold text-ink hover:bg-sand/50 transition">取消</button>
+          <button type="submit" id="editorModalSave" class="px-5 py-2 rounded-xl bg-forest text-white text-sm font-semibold hover:opacity-90 transition">儲存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="max-w-6xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-sand text-center text-xs text-muted">
+    2027 越峇雙城之旅｜12天11夜行程手冊 • 所有勾選、記帳與自訂項目皆自動儲存於本機瀏覽器
+  </footer>
+
+  <script>
+    // ---------- Helper Utilities ----------
+    const FALLBACK_SVG = (label) => {
+      const safe = String(label || 'Travel Photo').replace(/[<>&"']/g, '');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E3A2F"/><stop offset="100%" stop-color="#C86D51"/></linearGradient></defs>
+        <rect width="800" height="450" fill="url(#g)"/>
+        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#FAF8F5" font-family="sans-serif" font-size="28" font-weight="600">${safe}</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    };
+
+    const mapSearchUrl = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+    const mapDirUrl = (dest, origin = '', waypoints = []) => {
+      const p = new URLSearchParams({ api: '1', destination: dest });
+      if (origin) p.set('origin', origin);
+      if (waypoints.length) p.set('waypoints', waypoints.join('|'));
+      return `https://www.google.com/maps/dir/?${p.toString()}`;
+    };
+
+    const fmtNum = (n) => Math.round(n).toLocaleString('zh-Hant-TW');
+
+    function loadJSON(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function saveJSON(key, value) {
+      try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ---------- Data: 12-Day Itinerary ----------
+    const ITINERARY = [
+      {
+        day: 1, short: '1/24 (日)', date: '01/24 (日)', region: '胡志明市',
+        title: '台北出發 → 胡志明市轉機・化妝・逛街・西貢公主號',
+        hotel: 'Jan Hostel Central Point',
+        img: 'https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Tan Son Nhat International Airport', destination: 'Saigon Princess Cruise Ho Chi Minh City', waypoints: ['NaH Makeup Academy Ho Chi Minh City', 'DASPACE 99 Nguyen Hue Ho Chi Minh City'] },
+        items: [
+          { time: '07:45–10:20', highlight: true, text: '✈️ VN571 台北桃園 T2 → 胡志明市新山一 T2', sub: '3h 35m・經濟艙 A321（含餐點）・行李直掛峇里島', query: 'Tan Son Nhat International Airport Ho Chi Minh City' },
+          { time: '10:20–11:30', text: '⚡ 入境胡志明市（已訂機場快速通關）、前往市區', sub: '輕裝出發（託運行李已直掛）・快速通關節省排隊時間', query: 'Tan Son Nhat International Airport Ho Chi Minh City', link: 'https://tw.trip.com/things-to-do/detail/72967513', linkLabel: '🎫 Trip.com 快速通關' },
+          { time: '11:30–12:45', text: '午餐／簡單整理', sub: '預留緩衝時間前往化妝室' },
+          { time: '13:00–14:30', text: '💄 NaH Makeup Academy 化妝', sub: '預約時段 13:00', query: 'NaH Makeup Academy Ho Chi Minh City' },
+          { time: '14:30–17:30', text: '🛍️ 下午逛街購物', sub: '可彈性前往阮惠步行街、DASPACE 或第三郡小店', query: 'DASPACE 99 Nguyen Hue Ho Chi Minh City' },
+          { time: '18:00–18:30', text: '前往西貢港碼頭報到', sub: '預留登船與拍照時間', query: 'Saigon Port Terminal 5 Nguyen Tat Thanh' },
+          { time: '18:30–21:00', text: '🚢 西貢公主號（Saigon Princess）晚餐遊輪', sub: '夜遊西貢河・含晚餐', query: 'Saigon Princess Cruise Ho Chi Minh City' },
+          { time: '21:30', text: '返回過境／市區飯店休息', sub: '準備隔天早上 VN641 飛往峇里島', query: 'Jan Hostel Central Point Ho Chi Minh City' }
+        ],
+        tip: '隔夜中轉 23 小時 45 分・行李直掛峇里島（只需準備輕便過夜包）。'
+      },
+      {
+        day: 2, short: '1/25 (一)', date: '01/25 (一)', region: '峇里島', baliLabel: 'Bali Day 1',
+        tzBanner: true,
+        title: '抵達・庫塔',
+        hotel: 'Kuta Beach Club Hotel',
+        img: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Ngurah Rai International Airport Bali', destination: 'Sentosa Seafood Bali', waypoints: ['Kuta Beach Club Hotel Bali', 'Kuta Art Market Bali', 'Kuta Beach Bali'] },
+        items: [
+          { time: '10:05–15:00', highlight: true, text: '✈️ VN641 胡志明市新山一 T2 → 峇里島伍拉·賴 I', sub: '3h 55m・經濟艙 A321（含餐點）', query: 'I Gusti Ngurah Rai International Airport Bali' },
+          { time: '15:00–16:15', text: '入境、落地簽、領行李', sub: '預留 1–1.5 小時' },
+          { time: '16:15–16:45', text: '換匯', sub: '機場或合法換匯所' },
+          { time: '16:45–17:10', text: '🚗 已訂機場接機 → 飯店', sub: '伍拉·賴國際機場 (DPS) 接機｜預訂出發 15:41 → 抵達 Jl. Bakung Sari No.81, Kuta, Central Kuta', query: 'Jl. Bakung Sari No.81, Kuta, Central Kuta, Bali' },
+          { time: '17:10–17:40', text: '飯店 Check-in、放行李', query: 'Kuta Beach Club Hotel Bali' },
+          { time: '17:40–17:55', text: '🚶 步行 → Kuta Art Market' },
+          { time: '17:55–18:30', text: 'Kuta Art Market 藝術市集', sub: '部分攤位傍晚收攤', query: 'Kuta Art Market Bali' },
+          { time: '18:30–19:00', text: '庫塔海灘夕陽漫步', sub: '市集旁；日落約 18:50', query: 'Kuta Beach Bali' },
+          { time: '19:00–19:40', text: '🚗 車程 → Sentosa Seafood', sub: '司機到海灘接' },
+          { time: '19:40–21:00', text: 'Sentosa 海鮮晚餐', sub: '自費現場點餐', query: 'Sentosa Seafood Bali' },
+          { time: '21:15–21:45', text: '超市採買' },
+          { time: '22:00', text: '回飯店休息', query: 'Kuta Beach Club Hotel Bali' }
+        ]
+      },
+      {
+        day: 3, short: '1/26 (二)', date: '01/26 (二)', region: '峇里島', baliLabel: 'Bali Day 2',
+        title: '健身 → Canggu → 烏布',
+        hotel: 'Hideaway Villas Bali Ubud',
+        img: 'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Kuta Beach Club Hotel Bali', destination: 'Hideaway Villas Bali Ubud', waypoints: ['Obsidian Gym Bali Canggu', 'Passo by Nook Canggu Bali', 'Campuhan Ridge Walk Ubud', 'Babi Guling Ibu Oka Ubud'] },
+        items: [
+          { time: '07:05–07:45', text: '💄 起床、化妝打理', sub: '40 分鐘' },
+          { time: '07:45–08:15', text: '飯店早餐', sub: '30 分鐘' },
+          { time: '08:15–08:30', text: '🚗 車程 → OBSIDIAN GYM BALI Canggu (GP)', sub: '原訂 FTL GYM Bali Pemogan，已依需求更新' },
+          { time: '08:30–11:30', text: 'OBSIDIAN GYM BALI Canggu (GP) 健身', sub: '自費；3 小時', query: 'Obsidian Gym Bali Canggu' },
+          { time: '11:30–12:30', text: '🚗 車程 → Canggu', sub: '約 50–60 分；若已在 Canggu 健身可更彈性' },
+          { time: '12:30–14:15', text: 'Passo by Nook 稻田景觀午餐', sub: '自費現場點餐；時間更充裕悠閒', query: 'Passo by Nook Bali' },
+          { time: '14:15–15:45', text: '🚗 車程 → 烏布', sub: '含塞車緩衝' },
+          { time: '15:45–17:15', text: 'Campuhan Ridge Walk 田野漫步', sub: '先散步消化午餐、避開正午酷暑，日落約 18:50', query: 'Campuhan Ridge Walk Ubud Bali' },
+          { time: '17:30–18:30', text: 'Ibu Oka 烤豬飯（晚餐）', sub: '自費；兩餐間隔 3 小時剛剛好', query: 'Babi Guling Ibu Oka Ubud Bali' },
+          { time: '18:45–19:15', text: '超市採買' },
+          { time: '19:30', text: 'Villa 入住', query: 'Hideaway Villas Bali Ubud' }
+        ],
+        tip: '【備選順路建議】如果從 Canggu 吃完午餐時間充裕、想多看一個景點，可以順路去「塔曼阿雲寺（Taman Ayun Temple）」（車程約 30–45 分鐘，停留約 45–60 分鐘）再進烏布。'
+      },
+      {
+        day: 4, short: '1/27 (三)', date: '01/27 (三)', region: '峇里島', baliLabel: 'Bali Day 3',
+        title: '料理課程・烏布市區・瀑布',
+        hotel: 'Hideaway Villas Bali Ubud',
+        img: 'https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Hideaway Villas Bali Ubud', destination: 'Omma Dayclub Bali', waypoints: ['Ubud Art Market Bali', 'Ubud Palace Bali', 'Tegenungan Waterfall Bali'] },
+        items: [
+          { time: '05:50–06:30', text: '💄 起床、化妝打理', sub: '40 分鐘' },
+          { time: '06:30–07:15', text: 'Villa 早餐', sub: '45 分鐘；先跟 Villa 約好提早' },
+          { time: '07:15–07:30', text: 'Villa 門口等料理學校接送', query: 'Hideaway Villas Bali Ubud' },
+          { time: '08:00–08:45', text: '傳統市場導覽' },
+          { time: '09:15–10:00', text: '農場導覽' },
+          { time: '10:15–13:00', text: '料理課程（含午餐）' },
+          { time: '13:30–14:00', text: '離開農場，送回烏布市區', sub: '包車接手' },
+          { time: '14:00–15:00', text: 'Ubud Art Market 傳統市集', query: 'Ubud Art Market Bali' },
+          { time: '15:00–15:30', text: 'Ubud Palace 烏布皇宮', sub: '在市集對面', query: 'Ubud Palace Bali' },
+          { time: '15:30–16:10', text: '🚗 車程 → 德格農安瀑布' },
+          { time: '16:10–17:10', text: 'Tegenungan Waterfall', sub: '階梯多，穿好走的鞋', query: 'Tegenungan Waterfall Bali' },
+          { time: '17:15–19:00', text: 'Omma Dayclub 瀑布酒吧', sub: '自費；鞦韆天黑前結束', query: 'Omma Dayclub Bali' },
+          { time: '19:00–19:40', text: '🚗 回 Villa', query: 'Hideaway Villas Bali Ubud' }
+        ]
+      },
+      {
+        day: 5, short: '1/28 (四)', date: '01/28 (四)', region: '峇里島', baliLabel: 'Bali Day 4',
+        title: '梯田・古村・聖泉寺・金塔瑪尼',
+        hotel: 'Kudo Kintamani',
+        img: 'https://images.unsplash.com/photo-1604999333679-b86d54738315?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Hideaway Villas Bali Ubud', destination: 'Kudo Kintamani Bali', waypoints: ['Alas Harum Bali', 'Penglipuran Village Bali', 'Pura Tirta Empul Bali', 'Montana Del Cafe Bali'] },
+        items: [
+          { time: '08:05–08:45', text: '💄 起床、化妝打理', sub: '40 分鐘' },
+          { time: '08:45–09:30', text: 'Villa 早餐', sub: '45 分鐘' },
+          { time: '09:30–09:45', text: '退房' },
+          { time: '09:45–10:15', text: '🚗 車程 → 德格拉朗' },
+          { time: '10:15–11:45', text: 'Alas Harum 梯田俱樂部', sub: '含入場券；1.5 小時', query: 'Alas Harum Bali' },
+          { time: '11:45–13:00', text: 'Cretya Ubud 午餐', sub: '自費現場點餐', query: 'Cretya Ubud Bali' },
+          { time: '13:00–13:45', text: '🚗 車程 → 彭里普蘭村' },
+          { time: '13:45–14:45', text: 'Penglipuran Village 彭里普蘭村', query: 'Penglipuran Village Bali' },
+          { time: '14:45–15:25', text: '🚗 車程 → 聖泉寺' },
+          { time: '15:25–16:30', text: 'Pura Tirta Empul 聖泉寺', sub: '淨身需多留時間', query: 'Pura Tirta Empul Bali' },
+          { time: '16:30–17:15', text: '🚗 車程 → 金塔瑪尼', sub: '山路' },
+          { time: '17:15–18:45', text: 'Montana Del Cafe 火山景觀晚餐', sub: '自費現場點餐；看夕陽', query: 'Montana Del Cafe Kintamani Bali' },
+          { time: '19:00', text: '飯店入住，早點睡', sub: '隔天 02:30 出發', query: 'Kudo Kintamani Bali' }
+        ]
+      },
+      {
+        day: 6, short: '1/29 (五)', date: '01/29 (五)', region: '峇里島＆伊真', baliLabel: 'Bali Day 5',
+        tzBanner: true,
+        title: '巴杜爾日出 → 跳島到東爪哇',
+        hotel: 'Bobocabin Kawah Ijen',
+        img: 'https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Mount Batur Bali', destination: 'Bobocabin Kawah Ijen Banyuwangi', waypoints: ['Ayam Betutu Men Tempeh Gilimanuk', 'Gilimanuk Harbour Bali', 'Ketapang Ferry Port'] },
+        items: [
+          { time: '02:15–02:30', text: '起床、換登山裝', sub: '不用化妝' },
+          { time: '02:30', text: '飯店出發', query: 'Kudo Kintamani Bali' },
+          { time: '03:15–03:45', text: '抵達登山口，跟嚮導會合' },
+          { time: '03:45–05:45', text: '巴杜爾火山攻頂', sub: '約 2 小時', query: 'Mount Batur Bali' },
+          { time: '05:45–07:00', text: '山頂看日出、吃早餐', sub: '日出約 06:15；早餐時間足夠' },
+          { time: '07:00–09:00', text: '下山' },
+          { time: '09:00–09:40', text: '💄 回飯店化妝打理', sub: '40 分鐘' },
+          { time: '09:40–10:00', text: '退房' },
+          { time: '10:00–14:30', text: '🚗 車程 → 吉利馬努克港', sub: '約 4–4.5 小時，車上補眠' },
+          { time: '14:30–15:15', text: 'Ayam Betutu Men Tempeh 香料雞', sub: '自費；港口旁', query: 'Ayam Betutu Men Tempeh Gilimanuk' },
+          { time: '15:15–16:00', text: '⛴ 港口排隊、上船', sub: 'Ferizy 預訂', query: 'Gilimanuk Harbour Bali' },
+          { time: '16:00–17:00', text: '⛴ 渡輪橫渡峇里海峽', sub: '約 45–60 分' },
+          { time: '16:00', wib: true, highlight: true, text: '抵達卡塔彭港・手錶調慢 1 小時', query: 'Ketapang Ferry Port Banyuwangi' },
+          { time: '16:00–16:30', wib: true, highlight: true, text: '🚗 車程 → 博博小屋 – 伊真火山（Bobocabin Kawah Ijen）' },
+          { time: '16:30–19:00', wib: true, highlight: true, text: '入住、晚餐', sub: '晚餐自理', query: 'Bobocabin Kawah Ijen Banyuwangi' },
+          { time: '19:00', wib: true, highlight: true, text: '早點睡覺', sub: '半夜出發' }
+        ]
+      },
+      {
+        day: 7, short: '1/30 (六)', date: '01/30 (六)', region: '峇里島＆伊真', baliLabel: 'Bali Day 6',
+        tzBanner: true,
+        title: '伊真火山 → 回峇里島 Sanur',
+        hotel: 'eL Hotel & Resort - Sanur',
+        img: 'https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Kawah Ijen East Java', destination: 'eL Hotel & Resort Sanur Bali', waypoints: ['Ketapang Ferry Port', 'Gilimanuk Harbour Bali', 'ICON Bali Sanur'] },
+        items: [
+          { time: '23:20–00:00', wib: true, text: '💄 起床、打理（前一晚）', sub: '40 分鐘；登山可簡單打理' },
+          { time: '00:00–01:45', wib: true, text: '🚗 車程 → 伊真登山口' },
+          { time: '01:45–02:00', wib: true, text: '集合、領防毒面具、熱身', sub: '帶健康證明' },
+          { time: '02:00–03:30', wib: true, text: '上山健行約 3 km', sub: '火山灰坡較陡', query: 'Kawah Ijen East Java' },
+          { time: '03:30–04:15', wib: true, text: '下切火山口看藍火', sub: '面具務必戴好' },
+          { time: '05:00–06:00', wib: true, text: '觀景台看日出與藍色火山湖', sub: '日出約 05:20' },
+          { time: '06:30–08:30', wib: true, text: '下山' },
+          { time: '08:30–09:30', wib: true, text: '🚗 車程回飯店' },
+          { time: '09:30–10:15', wib: true, text: '洗澡、休息' },
+          { time: '10:15–11:00', wib: true, text: '飯店早午餐', sub: '45 分鐘' },
+          { time: '11:00–11:50', wib: true, text: '補眠、整理行李' },
+          { time: '11:50–12:00', wib: true, text: '💄 簡單打理', sub: '10 分鐘' },
+          { time: '12:00–12:30', wib: true, text: '🚗 車程 → 卡塔彭港' },
+          { time: '12:30–14:00', wib: true, text: '⛴ 排隊、渡輪回峇里島', query: 'Ketapang Ferry Port Banyuwangi' },
+          { time: '15:00', highlight: true, text: '抵達吉利馬努克・手錶調快 1 小時', query: 'Gilimanuk Harbour Bali' },
+          { time: '15:00–19:00', text: '🚗 車程 → Sanur', sub: '約 3.5–4 小時' },
+          { time: '19:00–20:30', text: 'ICON Bali 購物廣場、晚餐', query: 'ICON Bali Sanur' },
+          { time: '20:30–21:30', text: 'Sanur 洋人街、濱海步道散步', query: 'Jalan Danau Tamblingan Sanur Bali' },
+          { time: '21:30', text: 'Sanur 飯店入住', sub: '需確認飯店', query: 'eL Hotel & Resort Sanur Bali' }
+        ]
+      },
+      {
+        day: 8, short: '1/31 (日)', date: '01/31 (日)', region: '峇里島', baliLabel: 'Bali Day 7',
+        title: '飯店悠閒時光 → 機場',
+        hotel: 'CityHouse Nest LightHouse（晚間飛回胡志明市）',
+        img: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'eL Hotel & Resort Sanur Bali', destination: 'Ngurah Rai International Airport Bali', waypoints: ['Ibu Oki Jimbaran Bali'] },
+        items: [
+          { time: '08:30–09:10', text: '💄 睡飽起床、化妝打理', sub: '40 分鐘' },
+          { time: '09:10–09:55', text: '飯店早餐', sub: '45 分鐘' },
+          { time: '09:55–11:30', text: '📸 飯店悠閒時光、拍照', sub: '泳池、海灘；想散步可去旁邊的濱海步道', query: 'Sanur Beach Bali' },
+          { time: '11:30–11:50', text: '退房', sub: '多數飯店 12:00 前退房' },
+          { time: '11:50–12:25', text: '🚗 車程 → 金巴蘭', sub: '走跨海公路' },
+          { time: '12:25–13:15', text: 'Ibu Oki 香料雞飯', sub: '可選；自費現場點餐', query: 'Ibu Oki Jimbaran Bali' },
+          { time: '13:15–13:35', text: '🚗 車程 → 機場' },
+          { time: '13:35', text: '抵達機場、報到', sub: '起飛前約 2.5 小時', query: 'I Gusti Ngurah Rai International Airport Bali' },
+          { time: '16:05–19:00', highlight: true, text: '✈️ VN640 峇里島伍拉·賴 I → 胡志明市新山一 T2', sub: '3h 55m・經濟艙 A321（含點心）', query: 'Tan Son Nhat International Airport Ho Chi Minh City' },
+          { time: '19:00–20:00', text: '入境胡志明市、前往飯店 Check-in', sub: 'CityHouse Nest LightHouse（連住 4 晚）', query: 'CityHouse Nest LightHouse Ho Chi Minh City' },
+          { time: '20:30–22:00', text: '🍜 抵達胡志明市晚餐推薦（晚間營業順路）', sub: '① Phở Việt Nam 鐵鍋河粉（營業至 03:00）｜② Pizza 4P\'s 濱城店（週日營業至 23:00）｜③ Quán Cơm Tấm Hồng Calmette 炭烤肉排碎米飯（營業至 01:30）', query: 'Pho Viet Nam 14 Pham Hong Thai Ho Chi Minh City' }
+        ],
+        remindersBox: [
+          'Day 5、Day 6 都是半夜起床再加長途車程，車上記得補眠。',
+          '吉利馬努克 ⇄ 卡塔彭渡輪要先用 Ferizy App 訂票。',
+          'Ibu Oka、Omma 鞦韆、聖泉寺等營業時間以現場為準。',
+          '「自費現場點餐」的餐廳費用不含在行程內。'
+        ]
+      },
+      {
+        day: 9, short: '2/1 (一)', date: '02/01 (一)', region: '胡志明市', wishlistGroup: 'day9',
+        title: '濱城市場 × 獨立宮 × LOALOA 表演晚餐',
+        hotel: 'CityHouse Nest LightHouse',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/9/91/Ben_Thanh_market_2.jpg',
+        route: { origin: 'Ben Thanh Market Ho Chi Minh', destination: 'LOALOA Vietnam Culture & Dining Show', waypoints: ['Independence Palace Ho Chi Minh', 'Notre Dame Cathedral of Saigon'] },
+        items: [
+          { text: '09:00–09:40 起床、打理、飯店早餐', query: 'CityHouse Nest LightHouse Ho Chi Minh City' },
+          { text: '09:45–11:45 濱城市場周邊逛街（建議店家詳見下方備選清單）', query: 'Ben Thanh Market Ho Chi Minh City' },
+          { text: '12:00–13:15 午餐時間（可從下方備選店家挑選）' },
+          { text: '13:30–15:00 獨立宮參觀（避開正午酷暑）', query: 'Independence Palace Ho Chi Minh City' },
+          { text: '15:15–16:45 自由活動／放鬆時段（可參考下方按摩洗頭備選）' },
+          { text: '17:00–17:45 紅教堂（Notre Dame Cathedral）外觀拍照（獨立宮步行可達，中央郵局旁）', query: 'Notre Dame Cathedral of Saigon Ho Chi Minh City' },
+          { text: '18:00–18:30 【建議提早報到】前往 LOALOA Vietnam Culture & Dining Show', query: 'LOALOA Vietnam Culture & Dining Show Ho Chi Minh City' },
+          { text: '18:30–20:30 🎫 LOALOA Vietnam Culture & Dining Show（文化表演＋晚餐）—【預約場次參考，請以確認信為準】', query: 'LOALOA Vietnam Culture & Dining Show Ho Chi Minh City' },
+          { text: '20:45–21:30 散步回飯店休息', query: 'CityHouse Nest LightHouse Ho Chi Minh City' }
+        ],
+        tip: 'LOALOA 表演晚餐建議提早 30 分鐘抵達報到，並以實際預約確認信的開場時間為準。'
+      },
+      {
+        day: 10, short: '2/2 (二)', date: '02/02 (二)', region: '胡志明市', wishlistGroup: 'day10',
+        title: 'AoDai.Moment Studio 奧黛體驗 × 新定粉紅教堂 × Noir. 無光晚餐',
+        hotel: 'CityHouse Nest LightHouse',
+        img: 'https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'AoDai.Moment Studio Ho Chi Minh City', destination: 'Noir Dining in the Dark Ho Chi Minh', waypoints: ['Tan Dinh Church Ho Chi Minh'] },
+        items: [
+          { text: '08:30–09:15 起床、打理、早餐', query: 'CityHouse Nest LightHouse Ho Chi Minh City' },
+          { text: '09:30–10:30 AoDai.Moment Studio 奧黛體驗換裝', query: 'AoDai.Moment Studio Ho Chi Minh City' },
+          { text: '10:30–11:45 新定教堂（粉紅教堂）拍照', query: 'Tan Dinh Church Ho Chi Minh City' },
+          { text: '12:00–13:00 午餐時間（可從下方備選店家挑選）' },
+          { text: '13:15–14:30 歸還奧黛、咖啡廳避暑／自由活動（可參考下方備選清單）', query: 'AoDai.Moment Studio Ho Chi Minh City' },
+          { text: '14:45–18:30 下午自由時間（逛街或按摩洗頭，詳見下方備選）' },
+          { text: '18:45–19:00 【建議提早抵達】前往 Noir. Dining in the Dark 寄物、聽取說明', query: 'Noir Dining in the Dark Ho Chi Minh City' },
+          { text: '19:00–21:00 🎫 Noir. Dining in the Dark（無光晚餐體驗）—【常見晚餐場次參考，請以官網／確認信為準】', query: 'Noir Dining in the Dark Ho Chi Minh City' },
+          { text: '21:15 返回飯店休息', query: 'CityHouse Nest LightHouse Ho Chi Minh City' }
+        ],
+        tip: 'Noir. 無光晚餐會於入場前寄放發光物品（手機、手錶），請務必準時或提早抵達。'
+      },
+      {
+        day: 11, short: '2/3 (三)', date: '02/03 (三)', region: '胡志明市', wishlistGroup: 'day11',
+        title: '古芝地道 × 自由活動 × Chài Village 海鮮',
+        hotel: 'CityHouse Nest LightHouse',
+        img: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'Cu Chi Tunnels Ho Chi Minh', destination: 'Chài Village 99 Nguyen Hue Ho Chi Minh', waypoints: [] },
+        items: [
+          { text: '07:30–08:15 起床、早餐，飯店大廳集合出發', query: 'CityHouse Nest LightHouse Ho Chi Minh City' },
+          { text: '08:15–14:30 古芝地道半日遊（含來回車程與導覽）', query: 'Cu Chi Tunnels Ho Chi Minh City' },
+          { text: '14:30–15:00 返回市區（若有順路可回飯店放東西）' },
+          { text: '15:00–18:15 下午自由時間（按摩、採買伴手禮或逛街，可參考下方備選清單）' },
+          { text: '18:30–20:30 🎫 Chài Village 海鮮吃到飽晚餐（西貢河畔，建議提前訂位 +84 973 007 577）', query: 'Chài Village Saigon Garden 99 Nguyen Hue Ho Chi Minh City' },
+          { text: '20:45–21:45 自由活動後返回飯店打包行李（宵夜建議詳見下方備選）', query: 'CityHouse Nest LightHouse Ho Chi Minh City' }
+        ],
+        tip: '晚餐 Chài Village 建議事先訂位；未確定的 Spa、藥局與宵夜皆已移至下方備選建議清單。'
+      },
+      {
+        day: 12, short: '2/4 (四)', date: '02/04 (四)', region: '胡志明市',
+        title: '最後採買 → 返台',
+        hotel: '溫暖的家',
+        img: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80',
+        route: { origin: 'CityHouse Nest LightHouse Ho Chi Minh', destination: 'Tan Son Nhat International Airport', waypoints: ['Nguyen Hue Walking Street'] },
+        items: [
+          { text: '08:30–09:30 起床、早餐、整理最後行李', query: 'CityHouse Nest LightHouse Ho Chi Minh City' },
+          { text: '09:45–11:30 最後補貨（超市伴手禮、咖啡豆、藥妝）', query: 'Nguyen Hue Walking Street Ho Chi Minh City' },
+          { text: '11:30–12:00 退房、叫車前往新山一國際機場 (SGN)', query: 'CityHouse Nest LightHouse Ho Chi Minh City' },
+          { text: '12:00–12:45 車程抵達機場、辦理登機與退稅', query: 'Tan Son Nhat International Airport Ho Chi Minh City' },
+          { time: '16:50–21:10', highlight: true, text: '✈️ VN570 胡志明市新山一 T2 → 台北桃園 T2', sub: '3h 20m・經濟艙 A321（含餐點）', query: 'Taiwan Taoyuan International Airport Terminal 2' }
+        ],
+        tip: '出發前往機場前請再確認越南航空電子機票的實際起飛時間與航廈資訊。'
+      }
+    ];
+
+    // ---------- Data: Flights & Hotels ----------
+    const FLIGHTS = [
+      { leg: '去程 1', date: '2027/01/24 (週日)', code: 'VN571', route: 'TPE T2 → SGN T2', time: '07:45 – 10:20', note: '3h 35m｜空中巴士 A321（經濟艙・含餐點）｜隔夜中轉 23h 45m・行李直掛' },
+      { leg: '去程 2', date: '2027/01/25 (週一)', code: 'VN641', route: 'SGN T2 → DPS I', time: '10:05 – 15:00', note: '3h 55m｜空中巴士 A321（經濟艙・含餐點）' },
+      { leg: '回程 1', date: '2027/01/31 (週日)', code: 'VN640', route: 'DPS I → SGN T2', time: '16:05 – 19:00', note: '3h 55m｜空中巴士 A321（經濟艙・含點心）' },
+      { leg: '回程 2', date: '2027/02/04 (週四)', code: 'VN570', route: 'SGN T2 → TPE T2', time: '16:50 – 21:10', note: '3h 20m｜空中巴士 A321（經濟艙・含餐點）' }
+    ];
+
+    const HOTELS = [
+      { date: '01/24 – 01/25 (1晚)', name: 'Jan Hostel Central Point', loc: '越南 胡志明市', q: 'Jan Hostel Central Point Ho Chi Minh City' },
+      { date: '01/25 – 01/26 (1晚)', name: '庫塔海灘俱樂部飯店 (Kuta Beach Club Hotel)', loc: '峇里島 庫塔 Kuta', q: 'Kuta Beach Club Hotel Bali' },
+      { date: '01/26 – 01/28 (2晚)', name: '烏布隱世私人泳池 Villa (Hideaway Villas Bali)', loc: '峇里島 烏布 Ubud（私人泳池）', q: 'Hideaway Villas Bali Ubud' },
+      { date: '01/28 – 01/29 (1晚)', name: '庫多金塔馬尼火山景觀飯店 (Kudo Kintamani)', loc: '峇里島 金塔瑪尼火山區', q: 'Kudo Kintamani Bali' },
+      { date: '01/29 – 01/30 (1晚)', name: '博博小屋 – 伊真火山 (Bobocabin Kawah Ijen, Banyuwangi)', loc: '東爪哇 伊真火山外南夢', q: 'Bobocabin Kawah Ijen Banyuwangi' },
+      { date: '01/30 – 01/31 (1晚)', name: '巴厘島沙努爾 EL 飯店 (eL Hotel & Resort - Sanur)', loc: '峇里島 沙努爾 Sanur', q: 'eL Hotel & Resort Sanur Bali' },
+      { date: '01/31 – 02/04 (4晚)', name: 'CityHouse Nest LightHouse', loc: '越南 胡志明市（連住 4 晚）', q: 'CityHouse Nest LightHouse Ho Chi Minh City' }
+    ];
+
+    // ---------- Data: Bali Shopping List (With Day, Location & Time) ----------
+    const DEFAULT_BALI_SHOPPING = [
+      // 網友大推必買（截圖整理）
+      { id: 'bs1', cat: '網友大推必買', text: 'Secret Garden 香水 & 空間噴霧（推薦 Ethereal Woods、White Musk、Sleep Retreat）', day: '1/25 / 1/30 / 1/31', place: 'Beachwalk 商場 / ICON Bali / 機場免稅店', time: '1/30 19:00–20:30 或 1/31 13:35 報到後', done: false },
+      { id: 'bs2', cat: '網友大推必買', text: 'Jumbo 線香（Cendana Sydney 檀香款，可燃 5 小時）', day: '1/25 / 1/26', place: 'Bintang 超市 / 當地雜貨店', time: '1/25 21:15 或 1/26 18:45 超市採買', done: false },
+      { id: 'bs3', cat: '網友大推必買', text: '太陽牌花生（Kacang Matahari / Tari Bali）', day: '1/25 / 1/26 / 1/30', place: 'Bintang 超市 / ICON Bali 超市', time: '1/25 21:15 或 1/30 19:00–20:30', done: false },
+      { id: 'bs4', cat: '網友大推必買', text: 'BonCabe 辣椒粉', day: '1/25 / 1/26 / 1/30', place: 'Bintang 超市 / Indomaret', time: '1/25 21:15 或 1/26 18:45 超市採買', done: false },
+      { id: 'bs5', cat: '網友大推必買', text: 'FreshCare 精油滾珠瓶', day: '1/25 / 1/26 / 1/30', place: 'Indomaret / Alfamart 結帳櫃檯旁', time: '隨時看到超商即可入手', done: false },
+
+      // 香水／香氛線香
+      { id: 'bs6', cat: '香水／香氛線香', text: 'Sensatia Botanicals（峇里島天然護膚精油／香氛）', day: '1/25 / 1/27 / 1/30', place: 'Beachwalk / 烏布門市 / ICON Bali', time: '1/27 14:00–15:30 或 1/30 19:00–20:30', done: false },
+      { id: 'bs7', cat: '香水／香氛線香', text: 'Oaken Lab（文青質感手工香水品牌）', day: '1/26', place: 'Canggu 選品店', time: '1/26 12:30–14:15 午餐前後順逛', done: false },
+      { id: 'bs8', cat: '香水／香氛線香', text: 'Surya / Bali Ratih 身體噴霧與精油香皂', day: '1/25 / 1/26 / 1/30', place: 'Bintang 超市 / Krisna 伴手禮店', time: '1/25 21:15 或 1/30 19:00–20:30', done: false },
+
+      // 咖啡豆／茶
+      { id: 'bs9', cat: '咖啡豆／茶', text: 'Kintamani 金塔瑪尼單品咖啡豆（帶柑橘果香）', day: '1/28 / 1/29', place: '金塔瑪尼咖啡莊園 / Montana Del Cafe 周邊', time: '1/28 17:15–18:45 晚餐時段', done: false },
+      { id: 'bs10', cat: '咖啡豆／茶', text: 'Kopi Bali House（Butterfly 蝴蝶牌 / Bintang 經典阿拉比卡豆）', day: '1/25 / 1/26 / 1/30', place: 'Bintang 超市 / Sanur 超市', time: '1/25 21:15 或 1/30 19:00–20:30', done: false },
+      { id: 'bs11', cat: '咖啡豆／茶', text: 'Seniman Coffee Studio（烏布精品咖啡館自有烘焙豆）', day: '1/27', place: 'Jl. Sri Wedari No.5, Ubud', time: '1/27 14:00–15:30 烏布市區時段', done: false },
+      { id: 'bs12', cat: '咖啡豆／茶', text: 'Expat. Roasters（Canggu / 機場精品咖啡豆）', day: '1/26 / 1/31', place: 'Canggu 門市 / 伍拉·賴機場 (DPS)', time: '1/26 12:30–14:15 或 1/31 13:35 後', done: false },
+
+      // 香料／零食醬料
+      { id: 'bs13', cat: '香料／零食醬料', text: 'Bambu 印尼香料調理包（仁當牛肉、沙嗲、巴東風味）', day: '1/25 / 1/26 / 1/30', place: 'Bintang 超市 / ICON Bali 超市', time: '1/25 21:15 或 1/30 19:00–20:30', done: false },
+      { id: 'bs14', cat: '香料／零食醬料', text: 'ABC 甜醬油 (Kecap Manis) & 峇里島參巴辣醬 (Sambal)', day: '1/25 / 1/26 / 1/30', place: 'Bintang 超市 / Indomaret', time: '1/25 21:15 或 1/26 18:45 超市採買', done: false },
+      { id: 'bs15', cat: '香料／零食醬料', text: 'East Bali Cashews（東峇里島腰果：海鹽、巧克力、椰子）', day: '1/25 / 1/26 / 1/30', place: 'Bintang 超市 / Pepito / 機場', time: '1/25 21:15 或 1/30 19:00–20:30', done: false },
+      { id: 'bs16', cat: '香料／零食醬料', text: '肉桂粉、丁香、香茅茶與 Kusamba 天然海鹽', day: '1/27 / 1/30', place: '烏布傳統市集 / ICON Bali 超市', time: '1/27 14:00–15:00 或 1/30 19:00–20:30', done: false },
+
+      // 服飾／編織包
+      { id: 'bs17', cat: '服飾／編織包', text: '手工藤編包 & 蠟染印花洋裝（記得對半開始親切議價）', day: '1/27', place: 'Ubud Art Market（烏布傳統市集）', time: '1/27 14:00–15:00', done: false },
+      { id: 'bs18', cat: '服飾／編織包', text: 'Deus Ex Machina / Rip Curl 峇里島限定 T 恤', day: '1/25 / 1/26 / 1/30', place: 'Canggu 門市 / Kuta 海灘 / ICON Bali', time: '1/26 12:30–14:15 或 1/30 19:00–20:30', done: false },
+      { id: 'bs19', cat: '服飾／編織包', text: 'Bamboo Blonde / Magali Pascal 度假風亞麻女裝', day: '1/26 / 1/30', place: 'Canggu 商圈 / ICON Bali', time: '1/26 12:30–14:15 或 1/30 19:00–20:30', done: false },
+      { id: 'bs20', cat: '服飾／編織包', text: 'Joger 峇里島限定惡搞潮 T', day: '1/25', place: 'Joger Kuta（Jl. Raya Kuta）', time: '1/25 傍晚庫塔市區順路', done: false }
+    ];
+
+    // ---------- Data: Bali Curated Stores Along Route ----------
+    const BALI_STORES = [
+      {
+        cat: '🏋️ 運動服飾／衝浪機能',
+        items: [
+          { name: 'Activewear Bali / The Bali Active', area: 'Day 3 Canggu', note: '峇里島本地人氣運動服飾與瑜珈服，剪裁修身、透氣度極佳', q: 'Canggu activewear store Bali' },
+          { name: 'Rip Curl / Billabong / Quiksilver', area: 'Day 2 庫塔 & Day 7 ICON Bali', note: '衝浪運動機能、防曬衣與限定版 T 恤，庫塔海灘旁與 ICON Bali 都有大店', q: 'Rip Curl Kuta Bali' },
+          { name: 'Deus Ex Machina – Temple of Enthusiasm', area: 'Day 3 Canggu', note: '超紅衝浪重機潮牌，男裝運動休閒 T 恤與帽子必逛', q: 'Deus Ex Machina Canggu Bali' }
+        ]
+      },
+      {
+        cat: '👗 質感女裝／度假穿搭',
+        items: [
+          { name: 'Magali Pascal / Bamboo Blonde', area: 'Day 3 Canggu & Day 7 ICON Bali', note: '峇里島代表性度假風女裝，亞麻洋裝與印花質感都很棒', q: 'Bamboo Blonde Canggu Bali' },
+          { name: 'Bali Boat Shed', area: 'Day 3 Canggu 順路', note: '繽紛撞色店面超好拍，集結多個本地設計師女裝與度假服飾', q: 'Bali Boat Shed Canggu' },
+          { name: 'Ubud Art Market（烏布市集）', area: 'Day 4 烏布', note: '挖寶蠟染洋裝、寬褲與海島罩衫，記得對半開始親切議價', q: 'Ubud Art Market Bali' }
+        ]
+      },
+      {
+        cat: '👙 泳衣／比基尼',
+        items: [
+          { name: 'Baliswim / Cove Island Essentials', area: 'Day 3 Canggu', note: '歐美剪裁與韓系柔和色調泳衣，峇里島買質感好又比專櫃划算', q: 'Cove Island Essentials Canggu Bali' },
+          { name: '69slam Bali', area: 'Day 2 庫塔 & Day 7 Sanur', note: '峇里島發跡的超人氣印花泳衣品牌，男女款花色都超豐富', q: '69slam Kuta Bali' },
+          { name: 'ICON Bali 購物廣場（泳裝區）', area: 'Day 7 Sanur', note: '逛起來最舒服吹冷氣，一次逛齊多個國際與本地泳衣品牌', q: 'ICON Bali Sanur' }
+        ]
+      },
+      {
+        cat: '👜 包包／藤編與真皮',
+        items: [
+          { name: '烏布傳統市集（手工藤編包）', area: 'Day 4 烏布', note: '最經典的圓形竹編包、草編托特包，選擇最多、價格也最好談', q: 'Ubud Art Market Bali' },
+          { name: 'Threads of Life / 烏布手作皮件店', area: 'Day 4 烏布', note: '想找質感手工真皮側背包或編織托特包，烏布主街兩側非常好逛', q: 'Threads of Life Ubud Bali' },
+          { name: 'Kuta Art Market 藝術市集', area: 'Day 2 庫塔', note: '抵達第一天傍晚就能順路先看草編小包與海灘托特包', q: 'Kuta Art Market Bali' }
+        ]
+      }
+    ];
+
+    // ---------- Data: Ho Chi Minh City Shopping List ----------
+    const DEFAULT_HCMC_SHOPPING = [
+      { id: 'hs1', cat: '必買零食伴手禮', text: 'Oishi Pillows 夾心餅乾（藍 Oreo、Cộng 咖啡聯名、椰子）', day: '2/1 / 2/3 / 2/4', place: 'WinMart / Coopmart / 便利商店', time: '2/3 15:00–18:15 或 2/4 09:45–11:30', done: false },
+      { id: 'hs2', cat: '必買零食伴手禮', text: 'Baguette 蒜香小法棍餅乾、Star Kitchen 越式春捲', day: '2/1 / 2/3 / 2/4', place: '高島屋 (Takashimaya) / 濱城市場周邊', time: '2/1 09:45–11:45 或 2/4 09:45–11:30', done: false },
+      { id: 'hs3', cat: '必買零食伴手禮', text: 'Vinamit 冷凍乾燥榴槤乾 / 芭樂乾、Lay\'s 牛肉河粉洋芋片', day: '2/1 / 2/3 / 2/4', place: 'WinMart / Coopmart / 機場前超市', time: '2/3 15:00–18:15 或 2/4 09:45–11:30', done: false },
+      { id: 'hs4', cat: '必買零食伴手禮', text: 'Dạ Cá 鹹蛋魚皮餅乾、烤椰子餅 Bánh Dừa Nướng', day: '2/1 / 2/4', place: '濱城市場 / 各大超市伴手禮區', time: '2/1 09:45–11:45 或 2/4 09:45–11:30', done: false },
+      { id: 'hs5', cat: '藥妝＆日用品', text: '高露潔美白牙膏 / 哈利波特限定牙膏（建議於 Pharmacity 購買）', day: '2/1 / 2/2 / 2/3', place: '24H 連鎖藥局 Pharmacity（第一郡多間分店）', time: '2/1 15:15–16:45 或回飯店順路隨時買', done: false },
+      { id: 'hs6', cat: '藥妝＆日用品', text: '除疤膏（約台灣五分之一價格，24H 藥局可找）', day: '2/1 / 2/2 / 2/3', place: '24H 連鎖藥局 Pharmacity', time: '2/1 15:15–16:45 或 2/3 15:00–18:15', done: false },
+      { id: 'hs7', cat: '咖啡／飲品', text: '紅茶康普茶（超市熱門伴手禮）', day: '2/3 / 2/4', place: 'WinMart / Coopmart / 大型超市', time: '2/4 09:45–11:30 最後補貨', done: false }
+    ];
+
+    // ---------- Data: Wishlist / All Spots ----------
+    const VENUES = [
+      // 峇里島順路精選（運動服飾・女裝・泳衣・包包）
+      { id: 'bali-activewear', city: 'BALI', name: 'Activewear Bali / The Bali Active', cat: '運動服飾', group: 'bali-d3', addr: 'Canggu 商圈', hours: '依地圖為準', note: '峇里島本地人氣運動服飾與瑜珈服，剪裁修身、透氣度極佳', img: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-ripcurl', city: 'BALI', name: 'Rip Curl / Billabong / Quiksilver', cat: '運動服飾', group: 'bali-d2', addr: 'Kuta 海灘旁 & ICON Bali', hours: '每日 09:00-22:00', note: '衝浪運動機能、防曬衣與限定版 T 恤，庫塔海灘旁與 ICON Bali 都有大店', img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-deus', city: 'BALI', name: 'Deus Ex Machina – Temple of Enthusiasm', cat: '運動服飾', group: 'bali-d3', addr: 'Canggu（Jl. Pantai Batu Mejan）', hours: '每日 08:00-22:00', note: '超紅衝浪重機潮牌，男裝運動休閒 T 恤與帽子必逛', img: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-bamboo-blonde', city: 'BALI', name: 'Magali Pascal / Bamboo Blonde', cat: '質感女裝', group: 'bali-d3', addr: 'Canggu & ICON Bali', hours: '每日 09:00-21:00', note: '峇里島代表性度假風女裝，亞麻洋裝與印花質感都很棒', img: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-boat-shed', city: 'BALI', name: 'Bali Boat Shed', cat: '質感女裝', group: 'bali-d3', addr: 'Canggu / Seminyak 順路', hours: '每日 09:00-21:00', note: '繽紛撞色店面超好拍，集結多個本地設計師女裝與度假服飾', img: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-ubud-clothes', city: 'BALI', name: 'Ubud Art Market（蠟染洋裝與寬褲）', cat: '質感女裝', group: 'bali-d4', addr: '烏布市集（Ubud Palace 對面）', hours: '每日 09:00-18:00', note: '挖寶蠟染洋裝、寬褲與海島罩衫，記得對半開始親切議價', img: 'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-cove-swim', city: 'BALI', name: 'Baliswim / Cove Island Essentials', cat: '泳衣比基尼', group: 'bali-d3', addr: 'Canggu', hours: '依地圖為準', note: '歐美剪裁與韓系柔和色調泳衣，峇里島買質感好又比專櫃划算', img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-69slam', city: 'BALI', name: '69slam Bali', cat: '泳衣比基尼', group: 'bali-d2', addr: 'Kuta & Sanur', hours: '每日 09:00-22:00', note: '峇里島發跡的超人氣印花泳衣品牌，男女款花色都超豐富', img: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-icon-swim', city: 'BALI', name: 'ICON Bali 購物廣場（泳裝區）', cat: '泳衣比基尼', group: 'bali-d7', addr: 'Sanur 海濱', hours: '每日 10:00-22:00', note: '逛起來最舒服吹冷氣，一次逛齊多個國際與本地泳衣品牌', img: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-ubud-bag', city: 'BALI', name: '烏布傳統市集（手工藤編包）', cat: '包包藤編', group: 'bali-d4', addr: '烏布市集 Ubud Art Market', hours: '每日 09:00-18:00', note: '最經典的圓形竹編包、草編托特包，選擇最多、價格也最好談', img: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-threads', city: 'BALI', name: 'Threads of Life / 烏布手作皮件店', cat: '包包藤編', group: 'bali-d4', addr: '烏布主街兩側', hours: '依地圖為準', note: '想找質感手工真皮側背包或編織托特包，烏布主街兩側非常好逛', img: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-kuta-bag', city: 'BALI', name: 'Kuta Art Market 藝術市集（草編包）', cat: '包包藤編', group: 'bali-d2', addr: '庫塔海灘旁', hours: '每日 09:00-19:00', note: '抵達第一天傍晚就能順路先看草編小包與海灘托特包', img: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-secret-garden', city: 'BALI', name: 'Secret Garden（香氛／空間噴霧）', cat: '香氛香水', group: 'bali-d7', addr: 'ICON Bali / 機場 / 水明漾多間分店', hours: '每日 10:00-22:00', note: '網友激推後悔沒多帶！必買 Ethereal Woods、White Musk 香水與 Sleep Retreat 噴霧', img: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-sensatia', city: 'BALI', name: 'Sensatia Botanicals（天然保養香氛）', cat: '香氛香水', group: 'bali-d4', addr: '烏布 / Canggu / ICON Bali', hours: '每日 09:00-21:00', note: '峇里島本地天然護膚起家，精油滾珠、護唇膏與身體乳超好送禮', img: 'https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-oaken-lab', city: 'BALI', name: 'Oaken Lab / Bali Ratih', cat: '香氛香水', group: 'bali-d3', addr: 'Canggu 選品店', hours: '依地圖為準', note: '文青質感手工香氛與身體噴霧，木質調與草本調都非常耐聞', img: 'https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-celuk-silver', city: 'BALI', name: '烏布手工銀飾小店（Celuk 風格）', cat: '首飾銀飾', group: 'bali-d4', addr: '烏布主街 & Hanoman 街', hours: '每日 10:00-20:00', note: '峇里島手工銀飾很有名，戒指、耳環與細緻手鍊選擇超多，質感很好', img: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-sunaka', city: 'BALI', name: 'Sunaka Jewelry / Tulola', cat: '首飾銀飾', group: 'bali-d4', addr: '烏布 / ICON Bali', hours: '依地圖為準', note: '結合傳統工藝與現代極簡的設計師首飾品牌，適合挑一件紀念品', img: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-canggu-jewelry', city: 'BALI', name: 'Canggu 波希米亞選品首飾店', cat: '首飾銀飾', group: 'bali-d3', addr: 'Canggu Batu Bolong 街兩側', hours: '每日 09:00-21:00', note: '沿街超多 18K 鍍金、天然石與貝殼風格的度假風耳環與項鍊', img: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-seniman', city: 'BALI', name: 'Seniman Coffee Studio（烏布咖啡）', cat: '精品咖啡', group: 'bali-d4', addr: 'Jl. Sri Wedari No.5, Ubud', hours: '每日 07:30-22:00', note: '烏布最強精品咖啡館之一，店內有賣自家烘焙單品豆與濾掛包', img: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-expat', city: 'BALI', name: 'Expat. Roasters（Canggu / 機場）', cat: '精品咖啡', group: 'bali-d3', addr: 'Canggu / 伍拉·賴機場內', hours: '每日 07:00-18:00', note: '超人氣澳洲風格精品咖啡，包裝超帥，買回台灣當伴手禮很有面子', img: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-crave-coffee', city: 'BALI', name: 'BGS Bali / Revolver Espresso 咖啡館', cat: '精品咖啡', group: 'bali-d3', addr: 'Canggu 衝浪街區', hours: '每日 07:00-18:00', note: '衝浪客最愛的氛圍咖啡館，冰拿鐵與招牌豆都非常推薦', img: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80' },
+      // 補齊各區域空白分類
+      { id: 'bali-canggu-bag', city: 'BALI', name: 'Canggu 選品藤編＆真皮包店（Batu Bolong 街）', cat: '包包藤編', group: 'bali-d3', addr: 'Jl. Pantai Batu Bolong, Canggu', hours: '每日 09:00-21:00', note: '沿街超多質感真皮小方包、手工藤編托特包與草編帽，逛完 Passo 午餐順路挑', img: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-kuta-clothes', city: 'BALI', name: 'Beachwalk 購物中心（女裝區）', cat: '質感女裝', group: 'bali-d2', addr: 'Kuta 海灘正對面', hours: '每日 10:00-22:00', note: '庫塔海灘旁最大商場，ZARA、Mango 與本地度假品牌都很齊全', img: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-kuta-perfume', city: 'BALI', name: 'Beachwalk 商場（Secret Garden / Sensatia）', cat: '香氛香水', group: 'bali-d2', addr: 'Kuta 海灘旁 Beachwalk', hours: '每日 10:00-22:00', note: '抵達第一天就能先試香，喜歡的味道直接記起來', img: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-kuta-jewelry', city: 'BALI', name: 'Kuta Art Market 飾品攤＆Beachwalk 選品', cat: '首飾銀飾', group: 'bali-d2', addr: 'Kuta 海灘旁', hours: '每日 09:00-21:00', note: '平價海島貝殼飾品、銀戒與腳鍊，傍晚逛夕陽市集順路挖寶', img: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-kuta-coffee', city: 'BALI', name: 'Crate / Crumb & Coaster 庫塔咖啡', cat: '精品咖啡', group: 'bali-d2', addr: 'Kuta 市區（Jl. Benesari）', hours: '每日 07:30-19:00', note: '庫塔高評價早午餐與精品咖啡，適合喝杯冰美式消暑', img: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-ubud-active', city: 'BALI', name: 'Ubud Yoga House / 瑜珈服選品店', cat: '運動服飾', group: 'bali-d4', addr: '烏布 Hanoman 街周邊', hours: '每日 09:00-20:00', note: '烏布是瑜珈重鎮，沿路很多質感親膚的瑜珈與運動服飾店', img: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-ubud-swim', city: 'BALI', name: '烏布渡假村風泳裝選品店（Monkey Forest 街）', cat: '泳衣比基尼', group: 'bali-d4', addr: 'Jl. Monkey Forest, Ubud', hours: '每日 09:00-21:00', note: '逛完烏布皇宮與市集順路往下走，有很多歐美度假風泳衣與罩衫', img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-sanur-active', city: 'BALI', name: 'ICON Bali 運動機能專櫃區', cat: '運動服飾', group: 'bali-d7', addr: 'Sanur 海濱 ICON Bali', hours: '每日 10:00-22:00', note: 'Nike、Adidas、Rip Curl 等運動與衝浪品牌一次逛齊，冷氣超涼', img: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-sanur-clothes', city: 'BALI', name: 'ICON Bali 質感女裝區（Bamboo Blonde 等）', cat: '質感女裝', group: 'bali-d7', addr: 'Sanur 海濱 ICON Bali', hours: '每日 10:00-22:00', note: '行程尾聲想補買峇里島風洋裝，直接來 ICON Bali 吹冷氣最舒服', img: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-sanur-bag', city: 'BALI', name: 'ICON Bali ＆ Sanur 洋人街包袋選品', cat: '包包藤編', group: 'bali-d7', addr: 'Jl. Danau Tamblingan, Sanur', hours: '每日 10:00-22:00', note: '離境前一晚最後補貨藤編包、帆布托特與手工皮件的好地方', img: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-sanur-jewelry', city: 'BALI', name: 'ICON Bali ＆ Sanur 手作飾品選品', cat: '首飾銀飾', group: 'bali-d7', addr: 'Sanur 洋人街 / ICON Bali', hours: '每日 10:00-21:30', note: '有不少精緻的峇里島銀飾與珍珠耳環專櫃，適合當最後紀念', img: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bali-sanur-coffee', city: 'BALI', name: 'ICON Bali 咖啡區 / Massimo 周邊咖啡館', cat: '精品咖啡', group: 'bali-d7', addr: 'Sanur 海濱步道', hours: '每日 08:00-22:00', note: '逛完街坐下來喝杯咖啡、看海吹風，為峇里島行程收尾超愜意', img: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80' },
+
+      // 熱門餐廳
+      { id: 'pizza4ps-bt', name: "Pizza 4P's (濱城店)", cat: '熱門餐廳', group: 'day9', addr: '8 Thủ Khoa Huân, Bến Thành', hours: '一至六 11:00-24:00；日 11:00-23:00', note: '必點雙拼起司披薩淋蜂蜜、生火腿布拉塔起司（兩人約 NT$970）', img: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80' },
+      { id: 'pizza4ps-ltt', name: "Pizza 4P's (黎聖宗店)", cat: '熱門餐廳', group: 'day9', addr: 'Hẻm 8/15 Lê Thánh Tôn, Sài Gòn', hours: '每日 11:00-23:00', note: '日本街巷內旗艦氛圍，熱門時段建議先訂位', img: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80' },
+      { id: 'banh-canh-cua-87', name: 'Bánh Canh Cua 87', cat: '熱門餐廳', group: 'day10', addr: '87 Trần Khắc Chân, Tân Định', hours: '每日 11:00-21:00', note: '螃蟹米苔目，濃稠湯頭配蟹肉、蝦與鵪鶉蛋，可加油條', img: 'https://images.unsplash.com/photo-1582878837461-701ad7f78e9e?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bep-cuon', name: 'Bếp Cuốn Sài Gòn', cat: '熱門餐廳', group: 'flex', addr: '76 Võ Văn Tần, Xuân Hòa', hours: '每日 11:00-21:00', note: '春捲拼盤人均約 NT$300（註：不在胡志明市米其林名單）', img: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bep-me-in', name: 'Bếp Mẹ Ỉn（胖媽媽廚房）', cat: '熱門餐廳', group: 'day9', addr: '136/9 Lê Thánh Tôn（必比登）/ 165/50 Nguyễn Thái Bình', hours: '每日 10:30-22:30', note: '必比登推薦為黎聖宗店；必點越式煎餅與烤牛肉拼盤', img: 'https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=800&q=80' },
+      { id: 'little-hanoi', name: 'Little Hanoi Egg Coffee', cat: '熱門餐廳', group: 'day9', addr: '119/5 Yersin / 167 Ký Con / 258/1 Võ Thị Sáu', hours: '每日 07:00-21:30', note: '蛋咖啡早午餐，兩人約 NT$330', img: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80' },
+      { id: 'banh-xeo-46a', name: 'Bánh Xèo 46A', cat: '熱門餐廳', group: 'day10', addr: '46A Đinh Công Tráng, Tân Định', hours: '10:00-13:50、16:00-20:50', note: '米其林必比登海鮮煎餅，粉紅教堂步行 3 分鐘（避開午休）', img: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=80' },
+      { id: 'huong-binh', name: 'Phở Gà Bò Hương Bình', cat: '熱門餐廳', group: 'day10', addr: '新定教堂南側 Hai Bà Trưng 周邊', hours: '依地圖為準', note: '在地人氣雞肉／牛肉河粉', img: 'https://images.unsplash.com/photo-1503764654157-72d979d9af2f?auto=format&fit=crop&w=800&q=80' },
+      { id: 'pho-viet-nam', name: 'Phở Việt Nam', cat: '熱門餐廳', group: 'day9', addr: '14 Phạm Hồng Thái, Quận 1', hours: '營業至凌晨 03:00', note: '濱城市場旁米其林鐵鍋河粉，可加點油條', img: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80' },
+      { id: 'izakaya-maruco', name: 'IZAKAYA MARUCO', cat: '熱門餐廳', group: 'day11', addr: '西貢河東側 / Ngô Tất Tố 周邊', hours: '晚間時段', note: '日式居酒屋宵夜小酌備案', img: 'https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=800&q=80' },
+      { id: 'loaloa', name: 'LOALOA Culture & Dining Show', cat: '熱門餐廳', group: 'day9', addr: '獨立宮與濱城市場之間', hours: '晚間預約制', note: 'Day 9 晚餐：越南文化表演＋精緻套餐', img: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80' },
+      { id: 'noir', name: 'Noir. Dining in the Dark', cat: '熱門餐廳', group: 'day10', addr: '178-180D Hai Bà Trưng, Quận 1', hours: '晚間預約制', note: 'Day 10 晚餐：全黑感官無光晚餐體驗', img: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80' },
+      { id: 'chai-village', name: 'Chài Village 海鮮吃到飽', cat: '熱門餐廳', group: 'day11', addr: 'Saigon Garden, 99 Nguyễn Huệ 5F', hours: '每日 17:00-22:00', note: 'Day 11 慶功宴，訂位 +84 973 007 577', img: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80' },
+      { id: 'sol-kitchen', name: 'Sol Kitchen & Bar（拉丁美料理）', cat: '熱門餐廳', group: 'flex', addr: '110–112 Lý Tự Trọng, Quận 1（依地圖為準）', hours: '依地圖為準', note: 'IG 推薦：米其林入選拉丁美料理，味道層次豐富、環境氣氛很不錯', img: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80' },
+      { id: 'hanjanhae', name: 'Hanjanhae（道地韓式菜）', cat: '熱門餐廳', group: 'flex', addr: '胡志明市（依地圖為準）', hours: '依地圖為準', note: 'IG 推薦：幾乎都是韓國人來吃，烤肉脆口好入口、份量多 CP 值高', img: 'https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=800&q=80' },
+
+      // 巷弄小吃
+      { id: 'pho-chua-thanh', name: 'Phở Chua Thành（金字塔肉粽）', cat: '巷弄小吃', group: 'flex', addr: '242/101 Nguyễn Thiện Thuật, Bàn Cờ', hours: '每日 11:00-20:00', note: '巷內酸河粉小店，點 bánh giò 即為金字塔肉粽', img: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80' },
+      { id: 'com-tam-hong', name: 'Quán Cơm Tấm Hồng Calmette', cat: '巷弄小吃', group: 'flex', addr: '134 Hoàng Diệu, Khánh Hội', hours: '每日 15:30-01:30', note: '傍晚到深夜的路邊炭烤肉排碎米飯', img: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80' },
+      { id: 'chao-xua-29', name: 'Cháo Xưa 29（排骨粥）', cat: '巷弄小吃', group: 'day10', addr: '96 Đinh Tiên Hoàng, Tân Định', hours: '每日 07:30-22:00', note: '北越滑順排骨粥 cháo sườn，可加油條與肉鬆', img: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80' },
+      { id: 'phuc-hai', name: 'Phúc Hải（脆皮豬法包）', cat: '巷弄小吃', group: 'flex', addr: '3 Nguyễn Thượng Hiền, Bàn Cờ', hours: '每日 06:30-19:30', note: '外帶小攤，必點 bánh mì heo quay（脆皮燒肉）', img: 'https://images.unsplash.com/photo-1600454309261-3dc9b7597637?auto=format&fit=crop&w=800&q=80' },
+      { id: 'quan-nem', name: 'Quán Nem（炸蟹肉春捲）', cat: '巷弄小吃', group: 'flex', addr: '15E Nguyễn Thị Minh Khai, Sài Gòn', hours: '每日 10:00-22:00', note: '方形蟹肉春捲與烤肉米線（註：不在米其林名單）', img: 'https://images.unsplash.com/photo-1529563021893-cc83c992d75d?auto=format&fit=crop&w=800&q=80' },
+      { id: 'xoi-ga-no1', name: 'Xôi Gà Number One', cat: '巷弄小吃', group: 'day9', addr: '15 Nguyễn Trung Trực, Quận 1', hours: '依地圖為準', note: '米其林推薦雞肉糯米飯與甜玉米糯米飯', img: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80' },
+      { id: 'pho-vui-tofu', name: '隱藏版流動豆花（Pho Vui 旁）', cat: '巷弄小吃', group: 'flex', addr: '尋寶座標：Pho Vui（非豆花店名，地圖上沒有）', hours: '晚上才出沒', note: 'IG 推薦：奶香＋椰香濃郁，配類似芋圓 QQ 配料，熱熱一碗上面壓一層冰', img: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80' },
+      { id: 'ut-thuong-banhmi', name: 'Út Thương Bánh Mì（寶藏法棍）', cat: '巷弄小吃', group: 'flex', addr: '胡志明市（支援外送，依地圖為準）', hours: '依地圖為準', note: 'IG 推薦：寶藏小店，試過幾家這間最回味；能吃辣建議點大辣、多加配料', img: 'https://images.unsplash.com/photo-1600454309261-3dc9b7597637?auto=format&fit=crop&w=800&q=80' },
+
+      // 必喝甜點
+      { id: 'katinat', name: 'KATINAT（連鎖咖啡）', cat: '必喝甜點', group: 'day9', addr: '91 Đồng Khởi / 59B Nguyễn Du / 36 Nguyễn Thị Nghĩa', hours: '06:30-23:30（依分店）', note: '必點「酪梨椰子加椰子珍珠」', img: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80' },
+      { id: 'th-true-mart', name: 'TH true mart（紫米優格）', cat: '必喝甜點', group: 'flex', addr: '306 Nguyễn Thị Minh Khai, Bàn Cờ', hours: '每日 06:30-21:00', note: '招牌紫米優格，奶香濃郁不死甜', img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80' },
+      { id: 'cong-ca-phe', name: 'Cộng Cà phê（椰子冰沙）', cat: '必喝甜點', group: 'day10', addr: '新定教堂對面／多間分店', hours: '每日 07:00-23:00', note: '經典越共復古風，必喝椰子咖啡冰沙', img: 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80' },
+      { id: 'ca-phe-linh', name: 'Cà Phê Linh', cat: '必喝甜點', group: 'flex', addr: 'Trương Định 周邊（依地圖為準）', hours: '依地圖為準', note: 'IG 推薦：最中意的復古咖啡店，推薦冰咖啡與椰子冰淇淋咖啡', img: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80' },
+      { id: 'workshop-coffee', name: 'The Workshop Coffee', cat: '必喝甜點', group: 'flex', addr: '27 Ngô Đức Kế, Bến Nghé, Quận 1', hours: '每日 08:00-21:00', note: 'IG 推薦：空間寬敞，必點鹹冰咖啡（鹹甜拿捏剛好）、橄欖油麵包', img: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80' },
+
+      // 服飾購物
+      { id: 'nosbyn', name: 'Nosbyn', cat: '服飾購物', group: 'day9', addr: '濱城市場旁', hours: '依地圖為準', note: '極簡質感越南本土女裝', img: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80' },
+      { id: 'waa-studios', name: 'waa. studios', cat: '服飾購物', group: 'day9', addr: '濱城市場南側 / Ký Con 街周邊', hours: '依地圖為準', note: '地圖截圖標記服飾店', img: 'https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80' },
+      { id: 'tuyen-official', name: 'TUYÊN OFFICIAL', cat: '服飾購物', group: 'day10', addr: '新定教堂西北側', hours: '依地圖為準', note: '設計感女裝品牌', img: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80' },
+      { id: 'spice-canvas', name: 'Spice Canvas Atelier', cat: '服飾購物', group: 'day10', addr: '新定教堂東北側', hours: '依地圖為準', note: '地圖截圖標記質感小店', img: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80' },
+      { id: 'thekat', name: 'thekat.shop', cat: '服飾購物', group: 'flex', addr: '07 Trần Huy Liệu / 365 Nguyễn Đình Chiểu', hours: '每日 09:00-22:00', note: '職場氣質女裝，現場可平價修改', img: 'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=80' },
+      { id: 'daspace', name: 'DASPACE（60+ 品牌集合店）', cat: '服飾購物', group: 'day11', addr: '99 Nguyễn Huệ 3F, Sài Gòn', hours: '每日 09:00-22:00', note: '冷氣強大空間，就在 Chài Village 同棟大樓 3 樓', img: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80' },
+      { id: 'lsoul', name: 'LSOUL（明星愛牌）', cat: '服飾購物', group: 'flex', addr: '257B Nguyễn Trãi, Cầu Ông Lãnh', hours: '每日 08:30-22:00', note: 'BLACKPINK、aespa 穿過，擅長魚骨剪裁顯腰線', img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80' },
+      { id: 'pushpush', name: 'pushpush（爆紅中性神褲）', cat: '服飾購物', group: 'day10', addr: '20 Nguyễn Văn Nguyễn, Tân Định', hours: '每日 09:30-21:30', note: '位於粉紅教堂附近，非 Trần Quang Diệu 街', img: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bunny-hills', name: 'bunny hills', cat: '服飾購物', group: 'flex', addr: '25 Trần Quang Diệu', hours: '每日 10:30-21:00', note: 'Trần Quang Diệu 街設計款（Bunnyhillconcept）', img: 'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80' },
+      { id: 'lane-ci', name: 'LANE CI', cat: '服飾購物', group: 'flex', addr: '27 Trần Quang Diệu', hours: '每日 10:00-22:00', note: '派對魚骨洋裝（Lane Cì）', img: 'https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=800&q=80' },
+      { id: 'bong-store', name: 'Bống Store', cat: '服飾購物', group: 'flex', addr: '79 Trần Quang Diệu', hours: '平日 10:00-22:00；週末 09:00-22:00', note: '韓系甜美風格（到現場請對照招牌）', img: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80' },
+      { id: 'naga-shoes', name: 'Naga shoes', cat: '服飾購物', group: 'flex', addr: '95 Trần Quang Diệu / 26 Nguyễn Trãi', hours: '每日 10:00-21:40', note: '平價百搭高跟鞋', img: 'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80' },
+      { id: 'mieu', name: 'Miều', cat: '服飾購物', group: 'flex', addr: '100 Trần Quang Diệu', hours: '每日 09:00-22:00', note: '風格多元、尺碼選擇多', img: 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80' },
+      { id: 'the-ciu', name: 'THE C.I.U', cat: '服飾購物', group: 'flex', addr: '104 Trần Quang Diệu', hours: '每日 09:00-22:00', note: '剪裁俐落、版型強', img: 'https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=800&q=80' },
+
+      // 按摩洗頭 / 奧黛 / 景點
+      { id: 'win-royal-spa', name: 'Win Royal Spa', cat: '按摩洗頭', group: 'day9', addr: '濱城市場西南側', hours: '依地圖為準', note: '皇家越式按摩', img: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80' },
+      { id: 'vvip-king', name: 'VVIP King Barbershop', cat: '按摩洗頭', group: 'day9', addr: '濱城市場南側 / Ký Con 街周邊', hours: '依地圖為準', note: '天王越式洗頭', img: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80' },
+      { id: 'rose-spa', name: 'Rose Spa 古法草藥洗頭', cat: '按摩洗頭', group: 'day10', addr: '新定教堂東北側', hours: '依地圖為準', note: '逛完粉紅教堂去洗頭避暑超順路', img: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80' },
+      { id: 'momo-spa', name: 'MoMo Spa Massage & Nails Premium', cat: '按摩洗頭', group: 'day11', addr: '西貢河畔（近 Chài Village）', hours: '依地圖為準', note: '古芝地道回來先按個摩或做美甲再吃海鮮', img: 'https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=800&q=80' },
+      { id: 'em-ao-dai', name: 'EM ÁO DÀI - AO DAI RENTAL', cat: '奧黛出租', group: 'day10', addr: '新定教堂正旁邊', hours: '依地圖為準', note: '換好走幾步就到粉紅教堂拍照', img: 'https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80' },
+      { id: 'aodai-moment', name: 'AoDai.Moment Studio', cat: '奧黛出租', group: 'day10', addr: '新定教堂東北側', hours: '依地圖為準', note: '質感奧黛租借工作室', img: 'https://images.unsplash.com/photo-1557750255-c76072a7aad1?auto=format&fit=crop&w=800&q=80' },
+      { id: 'notre-dame', name: 'Notre Dame Cathedral（紅教堂）', cat: '景點', group: 'flex', addr: '01 Công xã Paris, Sài Gòn', hours: '全天可拍外觀', note: '獨立宮與 Chài Village 中間順路打卡', img: 'https://images.unsplash.com/photo-1583417267826-aebc4d1542e1?auto=format&fit=crop&w=800&q=80' },
+      { id: 'cafe-apt', name: '咖啡公寓（42 Nguyễn Huệ）', cat: '景點', group: 'day11', addr: '42 Nguyễn Huệ, Sài Gòn', hours: '每日 08:00-22:00', note: '阮惠步行街必拍地標，傍晚亮燈後超美', img: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80' },
+      { id: 'landmark-81', name: 'Landmark 81（高空景觀酒吧）', cat: '景點', group: 'flex', addr: '720A Điện Biên Phủ, Bình Thạnh', hours: '晚間夜景推薦', note: 'IG 推薦：只要點一杯飲品就能俯瞰整個胡志明市夜景，非常值得', img: 'https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80' }
+    ];
+
+    // ---------- Default Data: Reminders & Packing ----------
+    const DEFAULT_REMINDERS = [
+      { id: 'r1', date: '2026/12/20', text: '預訂機場 VIP 快速通關（1/24 胡志明市入境用）', done: false, link: 'https://tw.trip.com/things-to-do/detail/72967513' },
+      { id: 'r2', date: '2027/01/05', text: '申請越南電子簽證 (e-Visa) 與印尼 e-VOA 落地簽', done: false },
+      { id: 'r3', date: '2027/01/10', text: '預訂 Chài Village、LOALOA 表演晚餐、Noir. 無光晚餐', done: false },
+      { id: 'r4', date: '2027/01/12', text: '確認 Ferizy App 預訂吉利馬努克 ⇄ 卡塔彭渡輪票', done: false },
+      { id: 'r5', date: '2027/01/15', text: '開立伊真火山健行所需的英文健康證明', done: false },
+      { id: 'r6', date: '2027/01/20', text: '確認所有飯店、NaH Makeup Academy、AoDai.Moment Studio 與 DPS 接機時間', done: false },
+      { id: 'r7', date: '2027/01/22', text: '投保旅平險＋不便險、開通 eSIM / 漫遊', done: false }
+    ];
+
+    const DEFAULT_PACKING = [
+      { id: 'p1', cat: '證件與金融', text: '護照正本（效期 6 個月以上）', done: false },
+      { id: 'p2', cat: '證件與金融', text: '越南 e-Visa / 印尼 e-VOA 紙本列印備份', done: false },
+      { id: 'p3', cat: '證件與金融', text: '伊真火山英文健康證明', done: false },
+      { id: 'p4', cat: '證件與金融', text: '美金現鈔（換匯用）＆跨國信用卡', done: false },
+      { id: 'p5', cat: '火山健行裝備', text: '保暖防風外套（巴杜爾／伊真山頂很冷）', done: false },
+      { id: 'p6', cat: '火山健行裝備', text: '防滑登山鞋或好走的運動鞋', done: false },
+      { id: 'p7', cat: '火山健行裝備', text: '頭燈／手電筒與備用電池', done: false },
+      { id: 'p8', cat: '火山健行裝備', text: '護目鏡與濕紙巾（防火山灰與硫磺煙）', done: false },
+      { id: 'p9', cat: '越南生活避雷', text: '隨身面紙／濕紙巾（餐廳附的通常需付費）', done: false },
+      { id: 'p10', cat: '越南生活避雷', text: '腸胃藥、防蚊液與防曬乳', done: false },
+      { id: 'p11', cat: '衣物與盥洗', text: '輕便過夜包（1/24 胡志明市隔夜中轉用，行李直掛）', done: false },
+      { id: 'p12', cat: '衣物與盥洗', text: '泳衣、太陽眼鏡、遮陽帽', done: false },
+      { id: 'p13', cat: '電子與其他', text: '萬國轉接頭（越南／印尼通用雙圓孔）', done: false },
+      { id: 'p14', cat: '電子與其他', text: '行動電源（請務必放隨身行李）', done: false }
+    ];
+
+    // ---------- Application State ----------
+    const STORAGE_KEYS = {
+      itinerary: 'trip2027_itinerary_v2',
+      wishlist: 'trip2027_wishlist_v1',
+      reminders: 'trip2027_reminders_v1',
+      expenses: 'trip2027_expenses_v1',
+      rates: 'trip2027_rates_v1',
+      packing: 'trip2027_packing_v1',
+      baliShopping: 'trip2027_bali_shopping_v3',
+      hcmcShopping: 'trip2027_hcmc_shopping_v3'
+    };
+
+    let state = {
+      activeTab: 'itinerary',
+      selectedDay: 1,
+      editMode: false,
+      itinerary: loadJSON(STORAGE_KEYS.itinerary, ITINERARY),
+      wishlist: loadJSON(STORAGE_KEYS.wishlist, []),
+      reminders: loadJSON(STORAGE_KEYS.reminders, DEFAULT_REMINDERS),
+      expenses: loadJSON(STORAGE_KEYS.expenses, []),
+      rates: loadJSON(STORAGE_KEYS.rates, { vnd: 790, idr: 495, label: '預設參考匯率 (2026/12/17)' }),
+      packing: loadJSON(STORAGE_KEYS.packing, DEFAULT_PACKING),
+      baliShopping: loadJSON(STORAGE_KEYS.baliShopping, DEFAULT_BALI_SHOPPING),
+      hcmcShopping: loadJSON(STORAGE_KEYS.hcmcShopping, DEFAULT_HCMC_SHOPPING),
+      venueCity: 'HCMC',
+      venueCat: '全部',
+      venueArea: '全部區域',
+      expenseCat: '全部'
+    };
+
+    // ---------- Tab Switching ----------
+    function switchTab(tabId) {
+      state.activeTab = tabId;
+      document.querySelectorAll('.tab-pane').forEach(el => {
+        el.classList.toggle('active', el.id === `tab-${tabId}`);
+      });
+      document.querySelectorAll('.main-tab').forEach(btn => {
+        const isActive = btn.dataset.tab === tabId;
+        btn.classList.toggle('bg-forest', isActive);
+        btn.classList.toggle('text-white', isActive);
+        btn.classList.toggle('border-forest', isActive);
+        btn.classList.toggle('bg-white', !isActive);
+        btn.classList.toggle('text-ink', !isActive);
+        btn.classList.toggle('border-sand', !isActive);
+      });
+    }
+
+    // ---------- Lightbox Modal ----------
+    function openLightbox(src, caption) {
+      const modal = document.getElementById('lightboxModal');
+      const img = document.getElementById('lightboxImg');
+      const cap = document.getElementById('lightboxCaption');
+      if (!modal || !img) return;
+      img.src = src;
+      cap.textContent = caption || '';
+      modal.classList.add('open');
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightboxModal');
+      if (modal) modal.classList.remove('open');
+    }
+
+    // ---------- In-Page Editor Modal ----------
+    let editorSubmitHandler = null;
+
+    function openEditorModal({ title, fieldsHtml, saveLabel = '儲存', onSubmit }) {
+      const modal = document.getElementById('editorModal');
+      document.getElementById('editorModalTitle').textContent = title;
+      document.getElementById('editorModalFields').innerHTML = fieldsHtml;
+      document.getElementById('editorModalSave').textContent = saveLabel;
+      editorSubmitHandler = onSubmit;
+      modal.classList.add('open');
+    }
+
+    function closeEditorModal() {
+      document.getElementById('editorModal').classList.remove('open');
+      editorSubmitHandler = null;
+    }
+
+    // ---------- Render: Itinerary ----------
+    function renderDayPills() {
+      const container = document.getElementById('dayPills');
+      if (!container) return;
+      container.innerHTML = state.itinerary.map(d => {
+        const active = d.day === state.selectedDay;
+        return `<button type="button" onclick="selectDay(${d.day})" class="shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold border transition ${
+          active ? 'bg-forest text-white border-forest shadow-sm' : 'bg-white text-ink border-sand hover:bg-forest-light'
+        }">${escapeHtml(d.short)}</button>`;
+      }).join('');
+
+      document.getElementById('prevDayBtn').disabled = state.selectedDay <= 1;
+      document.getElementById('nextDayBtn').disabled = state.selectedDay >= state.itinerary.length;
+    }
+
+    function selectDay(dayNum) {
+      state.selectedDay = dayNum;
+      renderDayPills();
+      renderItinerary();
+    }
+
+    function renderItinerary() {
+      const container = document.getElementById('itineraryContainer');
+      if (!container) return;
+      const d = state.itinerary.find(x => x.day === state.selectedDay) || state.itinerary[0];
+      if (!d) return;
+
+      const routeBtn = d.route && d.route.destination
+        ? `<a href="${mapDirUrl(d.route.destination, d.route.origin || '', d.route.waypoints || [])}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-terracotta text-white text-xs sm:text-sm font-semibold hover:opacity-90 transition shadow-sm">🧭 開啟當日 Google 路線</a>`
+        : '';
+
+      const itemsHtml = (d.items || []).map((it, idx) => {
+        const timeBadge = it.time
+          ? `<span class="inline-block px-2 py-0.5 rounded-md text-xs font-bold mr-1.5 ${it.wib ? 'bg-gold-light text-gold border border-gold/30' : 'bg-forest-light text-forest'}">${escapeHtml(it.time)}${it.wib ? ' (WIB)' : ''}</span>`
+          : '';
+        const actions = [];
+        if (it.query) {
+          actions.push(`<a href="${mapSearchUrl(it.query)}" target="_blank" rel="noopener" class="px-2.5 py-1 rounded-full bg-forest-light text-forest text-xs font-semibold hover:bg-forest hover:text-white transition">📍 地圖</a>`);
+          actions.push(`<a href="${mapDirUrl(it.query)}" target="_blank" rel="noopener" class="px-2.5 py-1 rounded-full bg-terracotta-light text-terracotta text-xs font-semibold hover:bg-terracotta hover:text-white transition">🚗 導航</a>`);
+        }
+        if (it.link) {
+          actions.push(`<a href="${escapeHtml(it.link)}" target="_blank" rel="noopener" class="px-2.5 py-1 rounded-full bg-gold-light text-gold border border-gold/30 text-xs font-semibold hover:bg-gold hover:text-white transition">${escapeHtml(it.linkLabel || '🔗 連結')}</a>`);
+        }
+        if (state.editMode) {
+          actions.push(`<button type="button" onclick="editItemModal(${d.day}, ${idx})" class="px-2.5 py-1 rounded-full bg-white border border-sand text-xs font-semibold text-forest hover:bg-forest-light transition">✏️ 編輯</button>`);
+          actions.push(`<button type="button" onclick="deleteItem(${d.day}, ${idx})" class="px-2.5 py-1 rounded-full bg-white border border-terracotta/30 text-xs font-semibold text-terracotta hover:bg-terracotta hover:text-white transition">🗑 刪除</button>`);
+        }
+
+        return `<li class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 ${it.highlight ? 'bg-gold-light/60 -mx-3 px-3 rounded-xl' : ''}">
+          <div class="text-sm leading-relaxed">
+            <div>${timeBadge}<span class="${it.highlight ? 'font-bold text-forest' : 'text-ink font-medium'}">${escapeHtml(it.text)}</span></div>
+            ${it.sub ? `<div class="text-xs text-muted mt-0.5">${escapeHtml(it.sub)}</div>` : ''}
+          </div>
+          ${actions.length ? `<div class="flex flex-wrap gap-1.5 shrink-0">${actions.join('')}</div>` : ''}
+        </li>`;
+      }).join('');
+
+      const wishlistVenues = d.wishlistGroup
+        ? VENUES.filter(v => v.group === d.wishlistGroup)
+        : [];
+      const wishlistHtml = wishlistVenues.length
+        ? `<div class="mt-6 pt-5 border-t border-sand">
+            <h4 class="font-serif text-base font-bold text-forest mb-3">📍 當日順路備選店家（點擊可加入考慮）</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${wishlistVenues.map(v => {
+                const saved = state.wishlist.includes(v.id);
+                return `<div class="p-3 rounded-xl border ${saved ? 'border-terracotta bg-terracotta-light/40' : 'border-sand bg-cream'} flex items-start justify-between gap-2">
+                  <div class="min-w-0">
+                    <div class="text-xs font-bold text-terracotta">${escapeHtml(v.cat)}</div>
+                    <div class="text-sm font-bold text-ink truncate">${escapeHtml(v.name)}</div>
+                    <div class="text-xs text-muted mt-0.5">${escapeHtml(v.note)}</div>
+                  </div>
+                  <div class="flex flex-col gap-1.5 shrink-0">
+                    <button type="button" onclick="toggleWishlist('${v.id}')" class="px-2.5 py-1 rounded-full text-xs font-semibold transition ${saved ? 'bg-terracotta text-white' : 'bg-white border border-sand text-ink hover:border-terracotta'}">${saved ? '✓ 已考慮' : '＋ 考慮'}</button>
+                    <a href="${mapSearchUrl(v.name + ' Ho Chi Minh City')}" target="_blank" rel="noopener" class="px-2.5 py-1 rounded-full bg-forest-light text-forest text-xs font-semibold text-center hover:bg-forest hover:text-white transition">地圖</a>
+                  </div>
+                </div>`;
+              }).join('')}
+            </div>
+          </div>`
+        : '';
+
+      const fallbackSrc = FALLBACK_SVG(d.region);
+      container.innerHTML = `
+        <article class="bg-white rounded-3xl border border-sand overflow-hidden editorial-shadow">
+          <div class="relative h-52 sm:h-64 bg-forest overflow-hidden cursor-zoom-in" onclick="openLightbox('${escapeHtml(d.img)}', '${escapeHtml(d.date + ' ' + d.title)}')">
+            <img src="${escapeHtml(d.img)}" alt="${escapeHtml(d.title)}" onerror="this.onerror=null;this.src='${fallbackSrc}'" class="w-full h-full object-cover opacity-90 hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+              <div class="text-white">
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full bg-white text-forest text-xs font-bold">Day ${d.day}｜${escapeHtml(d.date)}</span>
+                  <span class="text-xs text-white/90">住宿：${escapeHtml(d.hotel || '—')}</span>
+                </div>
+                <h3 class="font-serif text-xl sm:text-2xl font-bold leading-snug">${escapeHtml(d.title)}</h3>
+              </div>
+              ${routeBtn}
+            </div>
+          </div>
+
+          <div class="p-5 sm:p-6">
+            ${state.editMode ? `
+              <div class="flex flex-wrap gap-2 mb-4 pb-3 border-b border-sand">
+                <button type="button" onclick="editDayMetaModal(${d.day})" class="px-3.5 py-1.5 rounded-full bg-forest-light text-forest text-xs font-semibold hover:bg-forest hover:text-white transition">✏️ 修改當日標題／住宿／提醒</button>
+                <button type="button" onclick="addItemModal(${d.day})" class="px-3.5 py-1.5 rounded-full bg-terracotta text-white text-xs font-semibold hover:opacity-90 transition">＋ 新增行程項目</button>
+              </div>
+            ` : ''}
+
+            ${d.tzBanner ? `<div class="mb-4 p-3 rounded-xl bg-gold-light border border-gold/30 text-xs sm:text-sm text-ink">⏰ <strong>時差提醒：</strong>峇里島時間 (WITA) 比台灣無時差，但比東爪哇伊真火山 (WIB) 快 1 小時。</div>` : ''}
+
+            <ul class="divide-y divide-sand">${itemsHtml}</ul>
+
+            ${d.tip ? `<div class="mt-5 p-3.5 rounded-xl bg-forest-light/70 border border-forest/15 text-xs sm:text-sm text-forest"><strong>💡 小提醒：</strong>${escapeHtml(d.tip)}</div>` : ''}
+
+            ${d.remindersBox ? `
+              <div class="mt-5 p-4 rounded-xl bg-terracotta-light border border-terracotta/25 text-xs sm:text-sm text-ink">
+                <div class="font-bold text-terracotta mb-1.5">📌 本段注意事項</div>
+                <ul class="list-disc list-inside space-y-1">${d.remindersBox.map(r => `<li>${escapeHtml(r)}</li>`).join('')}</ul>
+              </div>
+            ` : ''}
+
+            ${wishlistHtml}
+          </div>
+        </article>
+      `;
+    }
+
+    // ---------- Itinerary Editing Helpers ----------
+    function addItemModal(dayNum) {
+      openEditorModal({
+        title: `Day ${dayNum}｜新增行程項目`,
+        saveLabel: '新增',
+        fieldsHtml: `
+          <div><label class="block text-xs font-semibold text-muted mb-1">時間（選填）</label><input name="time" type="text" placeholder="例：14:00–15:30" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">行程內容 *</label><input name="text" type="text" required placeholder="例：喝椰子咖啡" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">備註（選填）</label><input name="sub" type="text" placeholder="例：建議先訂位" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">Google 地圖搜尋關鍵字（選填）</label><input name="query" type="text" placeholder="例：Cong Ca Phe Ho Chi Minh City" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+        `,
+        onSubmit: (fd) => {
+          const d = state.itinerary.find(x => x.day === dayNum);
+          if (!d) return;
+          d.items.push({
+            time: fd.get('time').trim(),
+            text: fd.get('text').trim(),
+            sub: fd.get('sub').trim(),
+            query: fd.get('query').trim()
+          });
+          saveJSON(STORAGE_KEYS.itinerary, state.itinerary);
+          renderItinerary();
+        }
+      });
+    }
+
+    function editItemModal(dayNum, idx) {
+      const d = state.itinerary.find(x => x.day === dayNum);
+      if (!d || !d.items[idx]) return;
+      const it = d.items[idx];
+      openEditorModal({
+        title: `Day ${dayNum}｜編輯行程項目`,
+        fieldsHtml: `
+          <div><label class="block text-xs font-semibold text-muted mb-1">時間</label><input name="time" type="text" value="${escapeHtml(it.time || '')}" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">行程內容 *</label><input name="text" type="text" required value="${escapeHtml(it.text || '')}" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">備註</label><input name="sub" type="text" value="${escapeHtml(it.sub || '')}" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">Google 地圖搜尋關鍵字</label><input name="query" type="text" value="${escapeHtml(it.query || '')}" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+        `,
+        onSubmit: (fd) => {
+          d.items[idx] = {
+            ...it,
+            time: fd.get('time').trim(),
+            text: fd.get('text').trim(),
+            sub: fd.get('sub').trim(),
+            query: fd.get('query').trim()
+          };
+          saveJSON(STORAGE_KEYS.itinerary, state.itinerary);
+          renderItinerary();
+        }
+      });
+    }
+
+    function deleteItem(dayNum, idx) {
+      const d = state.itinerary.find(x => x.day === dayNum);
+      if (!d) return;
+      d.items.splice(idx, 1);
+      saveJSON(STORAGE_KEYS.itinerary, state.itinerary);
+      renderItinerary();
+    }
+
+    function editDayMetaModal(dayNum) {
+      const d = state.itinerary.find(x => x.day === dayNum);
+      if (!d) return;
+      openEditorModal({
+        title: `Day ${dayNum}｜修改當日資訊`,
+        fieldsHtml: `
+          <div><label class="block text-xs font-semibold text-muted mb-1">當日標題 *</label><input name="title" type="text" required value="${escapeHtml(d.title || '')}" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">當晚住宿</label><input name="hotel" type="text" value="${escapeHtml(d.hotel || '')}" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm" /></div>
+          <div><label class="block text-xs font-semibold text-muted mb-1">小提醒</label><textarea name="tip" rows="3" class="w-full px-3 py-2 rounded-xl border border-sand bg-cream text-sm">${escapeHtml(d.tip || '')}</textarea></div>
+        `,
+        onSubmit: (fd) => {
+          d.title = fd.get('title').trim();
+          d.hotel = fd.get('hotel').trim();
+          d.tip = fd.get('tip').trim();
+          saveJSON(STORAGE_KEYS.itinerary, state.itinerary);
+          renderItinerary();
+        }
+      });
+    }
+
+    // ---------- Render: Flights & Hotels ----------
+    function renderFlightsAndHotels() {
+      const fGrid = document.getElementById('flightsGrid');
+      if (fGrid) {
+        fGrid.innerHTML = FLIGHTS.map(f => `
+          <div class="bg-white rounded-2xl border border-sand p-5 editorial-shadow card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-forest-light text-forest text-xs font-bold">${escapeHtml(f.leg)}</span>
+                <span class="font-mono text-xs font-bold text-terracotta">${escapeHtml(f.code)}</span>
+              </div>
+              <div class="text-xs text-muted mb-1">${escapeHtml(f.date)}</div>
+              <div class="font-serif text-lg font-bold text-ink">${escapeHtml(f.route)}</div>
+              <div class="text-xl font-bold text-forest mt-1">${escapeHtml(f.time)}</div>
+            </div>
+            <div class="text-xs text-muted mt-3 pt-3 border-t border-sand">${escapeHtml(f.note)}</div>
+          </div>
+        `).join('');
+      }
+
+      const hGrid = document.getElementById('hotelsGrid');
+      if (hGrid) {
+        hGrid.innerHTML = HOTELS.map(h => `
+          <div class="bg-white rounded-2xl border border-sand p-5 editorial-shadow card-hover flex flex-col justify-between gap-3">
+            <div>
+              <div class="text-xs font-bold text-terracotta mb-1">${escapeHtml(h.date)}</div>
+              <div class="font-serif text-lg font-bold text-forest">${escapeHtml(h.name)}</div>
+              <div class="text-xs text-muted mt-1">📍 ${escapeHtml(h.loc)}</div>
+            </div>
+            <div class="flex gap-2">
+              <a href="${mapSearchUrl(h.q)}" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-full bg-forest-light text-forest text-xs font-semibold hover:bg-forest hover:text-white transition">地圖</a>
+              <a href="${mapDirUrl(h.q)}" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-full bg-terracotta-light text-terracotta text-xs font-semibold hover:bg-terracotta hover:text-white transition">導航</a>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    // ---------- Render: Reminders & Countdown ----------
+    function renderCountdown() {
+      const target = new Date('2027-01-24T07:45:00+08:00').getTime();
+      const diff = Math.ceil((target - Date.now()) / (1000 * 60 * 60 * 24));
+      const daysEl = document.getElementById('countdownDays');
+      const labelEl = document.getElementById('countdownLabel');
+      if (daysEl && labelEl) {
+        if (diff > 0) {
+          daysEl.textContent = diff;
+          labelEl.textContent = '天後啟程';
+        } else if (diff === 0) {
+          daysEl.textContent = 'TODAY';
+          labelEl.textContent = '祝旅途愉快！';
+        } else {
+          daysEl.textContent = Math.abs(diff);
+          labelEl.textContent = '天（旅途進行或已結束）';
+        }
+      }
+    }
+
+    function renderReminders() {
+      const list = document.getElementById('remindersList');
+      if (!list) return;
+      const doneCount = state.reminders.filter(r => r.done).length;
+      const total = state.reminders.length;
+      const pct = total ? Math.round((doneCount / total) * 100) : 0;
+      document.getElementById('reminderProgressText').textContent = `${doneCount} / ${total} (${pct}%)`;
+      document.getElementById('reminderProgressBar').style.width = `${pct}%`;
+
+      list.innerHTML = state.reminders.map(r => `
+        <div class="bg-white rounded-2xl border border-sand p-4 editorial-shadow flex items-center justify-between gap-3">
+          <label class="flex items-start gap-3 cursor-pointer flex-1 min-w-0">
+            <input type="checkbox" ${r.done ? 'checked' : ''} onchange="toggleReminder('${r.id}')" class="mt-1 w-4 h-4 accent-forest rounded" />
+            <div class="min-w-0">
+              ${r.date ? `<span class="inline-block px-2 py-0.5 rounded-md bg-gold-light text-gold text-xs font-bold mr-1.5">${escapeHtml(r.date)}</span>` : ''}
+              <span class="text-sm font-medium ${r.done ? 'line-through text-muted' : 'text-ink'}">${escapeHtml(r.text)}</span>
+              ${r.link ? `<a href="${escapeHtml(r.link)}" target="_blank" rel="noopener" class="ml-2 inline-block text-xs font-semibold text-terracotta underline">前往查看 ↗</a>` : ''}
+            </div>
+          </label>
+          <button type="button" onclick="deleteReminder('${r.id}')" class="px-2.5 py-1 rounded-full text-xs text-muted hover:bg-terracotta-light hover:text-terracotta transition shrink-0">刪除</button>
+        </div>
+      `).join('');
+    }
+
+    function toggleReminder(id) {
+      const r = state.reminders.find(x => x.id === id);
+      if (r) {
+        r.done = !r.done;
+        saveJSON(STORAGE_KEYS.reminders, state.reminders);
+        renderReminders();
+      }
+    }
+
+    function deleteReminder(id) {
+      state.reminders = state.reminders.filter(x => x.id !== id);
+      saveJSON(STORAGE_KEYS.reminders, state.reminders);
+      renderReminders();
+    }
+
+    // ---------- Render: Bali Shopping List ----------
+    function renderBaliShopping() {
+      const done = state.baliShopping.filter(p => p.done).length;
+      const prog = document.getElementById('baliShopProgress');
+      if (prog) prog.textContent = `已購入 ${done} / ${state.baliShopping.length}`;
+
+      const groups = {};
+      state.baliShopping.forEach(p => {
+        if (!groups[p.cat]) groups[p.cat] = [];
+        groups[p.cat].push(p);
+      });
+
+      const container = document.getElementById('baliShoppingContainer');
+      if (!container) return;
+      container.innerHTML = Object.entries(groups).map(([cat, items]) => `
+        <div class="bg-white rounded-2xl border border-sand p-5 editorial-shadow">
+          <h3 class="font-serif text-lg font-bold text-forest mb-3 flex items-center justify-between">
+            <span>${escapeHtml(cat)}</span>
+            <span class="text-xs font-sans font-semibold text-terracotta bg-terracotta-light px-2.5 py-0.5 rounded-full">${items.length}</span>
+          </h3>
+          <ul class="space-y-3">
+            ${items.map(p => `
+              <li class="flex items-start justify-between gap-2 pb-2.5 border-b border-sand/60 last:border-b-0 last:pb-0">
+                <label class="flex items-start gap-2.5 cursor-pointer flex-1 min-w-0">
+                  <input type="checkbox" ${p.done ? 'checked' : ''} onchange="toggleBaliShop('${p.id}')" class="mt-1 w-4 h-4 accent-forest rounded shrink-0" />
+                  <div class="min-w-0">
+                    <div class="text-sm font-medium leading-relaxed ${p.done ? 'line-through text-muted' : 'text-ink'}">${escapeHtml(p.text)}</div>
+                    ${(p.day || p.place || p.time) ? `
+                      <div class="flex flex-wrap gap-1.5 mt-1.5">
+                        ${p.day ? `<span class="px-2 py-0.5 rounded-md bg-terracotta-light text-terracotta text-[11px] font-bold">📅 ${escapeHtml(p.day)}</span>` : ''}
+                        ${p.place ? `<span class="px-2 py-0.5 rounded-md bg-forest-light text-forest text-[11px] font-semibold">📍 ${escapeHtml(p.place)}</span>` : ''}
+                        ${p.time ? `<span class="px-2 py-0.5 rounded-md bg-gold-light text-gold text-[11px] font-semibold">⏰ ${escapeHtml(p.time)}</span>` : ''}
+                      </div>
+                    ` : ''}
+                  </div>
+                </label>
+                <button type="button" onclick="deleteBaliShop('${p.id}')" class="text-xs text-muted hover:text-terracotta shrink-0 mt-0.5">✕</button>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function toggleBaliShop(id) {
+      const p = state.baliShopping.find(x => x.id === id);
+      if (p) {
+        p.done = !p.done;
+        saveJSON(STORAGE_KEYS.baliShopping, state.baliShopping);
+        renderBaliShopping();
+      }
+    }
+
+    function deleteBaliShop(id) {
+      state.baliShopping = state.baliShopping.filter(x => x.id !== id);
+      saveJSON(STORAGE_KEYS.baliShopping, state.baliShopping);
+      renderBaliShopping();
+    }
+
+    // ---------- Render: Ho Chi Minh City Shopping List ----------
+    function renderHcmcShopping() {
+      const done = state.hcmcShopping.filter(p => p.done).length;
+      const prog = document.getElementById('hcmcShopProgress');
+      if (prog) prog.textContent = `已購入 ${done} / ${state.hcmcShopping.length}`;
+
+      const groups = {};
+      state.hcmcShopping.forEach(p => {
+        if (!groups[p.cat]) groups[p.cat] = [];
+        groups[p.cat].push(p);
+      });
+
+      const container = document.getElementById('hcmcShoppingContainer');
+      if (!container) return;
+      container.innerHTML = Object.entries(groups).map(([cat, items]) => `
+        <div class="bg-white rounded-2xl border border-sand p-5 editorial-shadow">
+          <h3 class="font-serif text-lg font-bold text-forest mb-3 flex items-center justify-between">
+            <span>${escapeHtml(cat)}</span>
+            <span class="text-xs font-sans font-semibold text-terracotta bg-terracotta-light px-2.5 py-0.5 rounded-full">${items.length}</span>
+          </h3>
+          <ul class="space-y-3">
+            ${items.map(p => `
+              <li class="flex items-start justify-between gap-2 pb-2.5 border-b border-sand/60 last:border-b-0 last:pb-0">
+                <label class="flex items-start gap-2.5 cursor-pointer flex-1 min-w-0">
+                  <input type="checkbox" ${p.done ? 'checked' : ''} onchange="toggleHcmcShop('${p.id}')" class="mt-1 w-4 h-4 accent-forest rounded shrink-0" />
+                  <div class="min-w-0">
+                    <div class="text-sm font-medium leading-relaxed ${p.done ? 'line-through text-muted' : 'text-ink'}">${escapeHtml(p.text)}</div>
+                    ${(p.day || p.place || p.time) ? `
+                      <div class="flex flex-wrap gap-1.5 mt-1.5">
+                        ${p.day ? `<span class="px-2 py-0.5 rounded-md bg-terracotta-light text-terracotta text-[11px] font-bold">📅 ${escapeHtml(p.day)}</span>` : ''}
+                        ${p.place ? `<span class="px-2 py-0.5 rounded-md bg-forest-light text-forest text-[11px] font-semibold">📍 ${escapeHtml(p.place)}</span>` : ''}
+                        ${p.time ? `<span class="px-2 py-0.5 rounded-md bg-gold-light text-gold text-[11px] font-semibold">⏰ ${escapeHtml(p.time)}</span>` : ''}
+                      </div>
+                    ` : ''}
+                  </div>
+                </label>
+                <button type="button" onclick="deleteHcmcShop('${p.id}')" class="text-xs text-muted hover:text-terracotta shrink-0 mt-0.5">✕</button>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function toggleHcmcShop(id) {
+      const p = state.hcmcShopping.find(x => x.id === id);
+      if (p) {
+        p.done = !p.done;
+        saveJSON(STORAGE_KEYS.hcmcShopping, state.hcmcShopping);
+        renderHcmcShopping();
+      }
+    }
+
+    function deleteHcmcShop(id) {
+      state.hcmcShopping = state.hcmcShopping.filter(x => x.id !== id);
+      saveJSON(STORAGE_KEYS.hcmcShopping, state.hcmcShopping);
+      renderHcmcShopping();
+    }
+
+    // ---------- Render: Venues / Wishlist ----------
+    function getVenueArea(v) {
+      if (v.city === 'BALI') {
+        if (v.group === 'bali-d2') return '庫塔 Kuta (1/25)';
+        if (v.group === 'bali-d3') return 'Canggu 商圈 (1/26)';
+        if (v.group === 'bali-d4') return '烏布 Ubud (1/27)';
+        if (v.group === 'bali-d7') return '沙努爾 Sanur / ICON Bali (1/30)';
+        return '峇里島其他';
+      }
+      if (v.group === 'day9') return '濱城市場周邊 (2/1)';
+      if (v.group === 'day10') return '粉紅教堂／新定 (2/2)';
+      if (v.group === 'day11') return '阮惠步行街／西貢河畔 (2/3)';
+      if ((v.addr || '').includes('Trần Quang Diệu')) return 'Trần Quang Diệu 街';
+      return '舊第三郡／其他區域';
+    }
+
+    function setVenueCity(city) {
+      state.venueCity = city;
+      state.venueCat = '全部';
+      state.venueArea = '全部區域';
+      renderVenues();
+    }
+
+    function toggleWishlist(id) {
+      const idx = state.wishlist.indexOf(id);
+      if (idx >= 0) state.wishlist.splice(idx, 1);
+      else state.wishlist.push(id);
+      saveJSON(STORAGE_KEYS.wishlist, state.wishlist);
+      renderVenues();
+      renderItinerary();
+    }
+
+    function renderVenues() {
+      const counter = document.getElementById('wishlistCounter');
+      if (counter) counter.textContent = `已加入考慮：${state.wishlist.length} 間`;
+
+      const hcmcBtn = document.getElementById('venueCityHcmc');
+      const baliBtn = document.getElementById('venueCityBali');
+      if (hcmcBtn && baliBtn) {
+        const isHcmc = state.venueCity === 'HCMC';
+        hcmcBtn.className = `px-4 py-2 rounded-full text-sm font-bold border transition ${isHcmc ? 'bg-forest text-white border-forest' : 'bg-white text-ink border-sand hover:bg-forest-light'}`;
+        baliBtn.className = `px-4 py-2 rounded-full text-sm font-bold border transition ${!isHcmc ? 'bg-forest text-white border-forest' : 'bg-white text-ink border-sand hover:bg-forest-light'}`;
+      }
+
+      const cityVenues = VENUES.filter(v => (v.city || 'HCMC') === state.venueCity);
+
+      const cats = ['全部', '已加入考慮', ...new Set(cityVenues.map(v => v.cat))];
+      const filterEl = document.getElementById('venueFilters');
+      if (filterEl) {
+        filterEl.innerHTML = cats.map(c => {
+          const active = state.venueCat === c;
+          return `<button type="button" onclick="setVenueCat('${escapeHtml(c)}')" class="shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition ${
+            active ? 'bg-forest text-white border-forest' : 'bg-white text-ink border-sand hover:bg-forest-light'
+          }">${escapeHtml(c)}</button>`;
+        }).join('');
+      }
+
+      const areas = state.venueCity === 'BALI'
+        ? ['全部區域', '庫塔 Kuta (1/25)', 'Canggu 商圈 (1/26)', '烏布 Ubud (1/27)', '沙努爾 Sanur / ICON Bali (1/30)']
+        : ['全部區域', '濱城市場周邊 (2/1)', '粉紅教堂／新定 (2/2)', '阮惠步行街／西貢河畔 (2/3)', 'Trần Quang Diệu 街', '舊第三郡／其他區域'];
+      const areaEl = document.getElementById('venueAreaFilters');
+      if (areaEl) {
+        areaEl.innerHTML = areas.map(a => {
+          const active = state.venueArea === a;
+          return `<button type="button" onclick="setVenueArea('${escapeHtml(a)}')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold border transition ${
+            active ? 'bg-terracotta text-white border-terracotta' : 'bg-cream text-muted border-sand hover:bg-terracotta-light hover:text-terracotta'
+          }">📍 ${escapeHtml(a)}</button>`;
+        }).join('');
+      }
+
+      const filtered = cityVenues.filter(v => {
+        const matchCat = state.venueCat === '全部'
+          ? true
+          : state.venueCat === '已加入考慮'
+            ? state.wishlist.includes(v.id)
+            : v.cat === state.venueCat;
+        const matchArea = state.venueArea === '全部區域' || getVenueArea(v) === state.venueArea;
+        return matchCat && matchArea;
+      });
+
+      const grid = document.getElementById('venuesGrid');
+      if (!grid) return;
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-muted bg-white rounded-2xl border border-sand">目前沒有符合篩選條件的店家</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(v => {
+        const saved = state.wishlist.includes(v.id);
+        const fb = FALLBACK_SVG(v.name);
+        const areaLabel = getVenueArea(v);
+        const mapSuffix = v.city === 'BALI' ? ' Bali' : ' Ho Chi Minh City';
+        return `
+          <div class="bg-white rounded-2xl border ${saved ? 'border-terracotta' : 'border-sand'} overflow-hidden editorial-shadow card-hover flex flex-col">
+            <div class="relative h-40 bg-forest overflow-hidden cursor-zoom-in" onclick="openLightbox('${escapeHtml(v.img)}', '${escapeHtml(v.name)}')">
+              <img src="${escapeHtml(v.img)}" alt="${escapeHtml(v.name)}" onerror="this.onerror=null;this.src='${fb}'" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-white/95 text-forest text-xs font-bold shadow-sm">${escapeHtml(v.cat)}</span>
+              <span class="absolute bottom-3 left-3 px-2.5 py-0.5 rounded-full bg-terracotta/90 text-white text-[11px] font-semibold shadow-sm">📍 ${escapeHtml(areaLabel)}</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <h4 class="font-serif text-lg font-bold text-ink">${escapeHtml(v.name)}</h4>
+                <p class="text-xs text-muted mt-1">📍 ${escapeHtml(v.addr)}</p>
+                <p class="text-xs text-muted mt-0.5">🕒 ${escapeHtml(v.hours)}</p>
+                <p class="text-xs text-ink/90 mt-2 leading-relaxed">${escapeHtml(v.note)}</p>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-3 border-t border-sand">
+                <button type="button" onclick="toggleWishlist('${v.id}')" class="px-3 py-1.5 rounded-full text-xs font-semibold transition ${saved ? 'bg-terracotta text-white' : 'bg-cream border border-sand text-ink hover:border-terracotta'}">${saved ? '✓ 已加入考慮' : '＋ 加入考慮'}</button>
+                <div class="flex gap-1.5">
+                  <a href="${mapSearchUrl(v.name + mapSuffix)}" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded-full bg-forest-light text-forest text-xs font-semibold hover:bg-forest hover:text-white transition">地圖</a>
+                  <a href="${mapDirUrl(v.name + mapSuffix)}" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded-full bg-terracotta-light text-terracotta text-xs font-semibold hover:bg-terracotta hover:text-white transition">導航</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function setVenueCat(c) {
+      state.venueCat = c;
+      renderVenues();
+    }
+
+    function setVenueArea(a) {
+      state.venueArea = a;
+      renderVenues();
+    }
+
+    // ---------- Render: Expense Tracker ----------
+    function toTwd(amount, currency) {
+      const a = Number(amount) || 0;
+      if (currency === 'VND') return a / (Number(state.rates.vnd) || 790);
+      if (currency === 'IDR') return a / (Number(state.rates.idr) || 495);
+      return a;
+    }
+
+    function getSplitLabel(split) {
+      if (split === '顧') return '全額算顧的';
+      if (split === '陳') return '全額算陳的';
+      return '均分 (顧、陳各半)';
+    }
+
+    function calcSettlement() {
+      let paidGu = 0, paidChen = 0, shareGu = 0, shareChen = 0;
+      state.expenses.forEach(e => {
+        const twd = toTwd(e.amount, e.currency);
+        const payer = e.payer || '顧';
+        const split = e.split || '均分';
+        if (payer === '陳') paidChen += twd;
+        else paidGu += twd;
+
+        if (split === '顧') shareGu += twd;
+        else if (split === '陳') shareChen += twd;
+        else {
+          shareGu += twd / 2;
+          shareChen += twd / 2;
+        }
+      });
+      const guNet = paidGu - shareGu;
+      return { paidGu, paidChen, shareGu, shareChen, guNet };
+    }
+
+    function renderExpenses() {
+      const daySelect = document.getElementById('expDay');
+      if (daySelect && !daySelect.options.length) {
+        daySelect.innerHTML = `<option value="事前">事前</option>` +
+          state.itinerary.map(d => `<option value="${escapeHtml(d.short)}">${escapeHtml(d.short)}</option>`).join('');
+      }
+      document.getElementById('rateVndInput').value = state.rates.vnd;
+      document.getElementById('rateIdrInput').value = state.rates.idr;
+      document.getElementById('rateStatusBadge').textContent = state.rates.label || '預設參考匯率';
+
+      let totalTwd = 0, sumVnd = 0, sumIdr = 0, sumTwd = 0;
+      state.expenses.forEach(e => {
+        const amt = Number(e.amount) || 0;
+        if (e.currency === 'VND') sumVnd += amt;
+        else if (e.currency === 'IDR') sumIdr += amt;
+        else sumTwd += amt;
+        totalTwd += toTwd(amt, e.currency);
+      });
+
+      document.getElementById('kpiTotalTwd').textContent = `NT$ ${fmtNum(totalTwd)}`;
+      document.getElementById('kpiVnd').textContent = `${fmtNum(sumVnd)} ₫`;
+      document.getElementById('kpiIdr').textContent = `Rp ${fmtNum(sumIdr)}`;
+      document.getElementById('kpiTwd').textContent = `NT$ ${fmtNum(sumTwd)}`;
+
+      const settle = calcSettlement();
+      document.getElementById('paidGu').textContent = `NT$ ${fmtNum(settle.paidGu)}`;
+      document.getElementById('shareGu').textContent = `NT$ ${fmtNum(settle.shareGu)}`;
+      document.getElementById('paidChen').textContent = `NT$ ${fmtNum(settle.paidChen)}`;
+      document.getElementById('shareChen').textContent = `NT$ ${fmtNum(settle.shareChen)}`;
+      const badge = document.getElementById('settlementResultBadge');
+      const diffAbs = Math.round(Math.abs(settle.guNet));
+      if (diffAbs < 1) {
+        badge.textContent = '目前結清，互不相欠';
+      } else if (settle.guNet > 0) {
+        badge.textContent = `👉 陳 應給 顧 NT$ ${fmtNum(diffAbs)}`;
+      } else {
+        badge.textContent = `👉 顧 應給 陳 NT$ ${fmtNum(diffAbs)}`;
+      }
+
+      const cats = ['全部', '餐飲', '交通', '購物', '住宿', '門票', '其他'];
+      document.getElementById('expenseFilters').innerHTML = cats.map(c => {
+        const active = state.expenseCat === c;
+        return `<button type="button" onclick="setExpenseCat('${c}')" class="px-3 py-1 rounded-full text-xs font-semibold border transition ${
+          active ? 'bg-forest text-white border-forest' : 'bg-cream text-ink border-sand'
+        }">${c}</button>`;
+      }).join('');
+
+      const filtered = state.expenseCat === '全部'
+        ? state.expenses
+        : state.expenses.filter(e => e.cat === state.expenseCat);
+      const subtotal = filtered.reduce((acc, e) => acc + toTwd(e.amount, e.currency), 0);
+      document.getElementById('expenseSubtotal').textContent = `篩選小計：NT$ ${fmtNum(subtotal)}`;
+
+      const list = document.getElementById('expensesList');
+      if (!filtered.length) {
+        list.innerHTML = `<div class="py-8 text-center text-sm text-muted">尚無記帳紀錄，可從上方表單新增一筆。</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(e => {
+        const payer = e.payer || '顧';
+        const split = e.split || '均分';
+        const curBadgeClass = e.currency === 'VND'
+          ? 'bg-forest-light text-forest border border-forest/25'
+          : e.currency === 'IDR'
+            ? 'bg-terracotta-light text-terracotta border border-terracotta/25'
+            : 'bg-gold-light text-gold border border-gold/30';
+        return `
+        <div class="py-3 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-forest-light text-forest text-xs font-bold">${escapeHtml(e.day)}</span>
+              <span class="px-2 py-0.5 rounded-md bg-terracotta-light text-terracotta text-xs font-semibold">${escapeHtml(e.cat)}</span>
+              <span class="px-2 py-0.5 rounded-md bg-gold-light text-gold border border-gold/25 text-xs font-semibold">${escapeHtml(payer)}墊付</span>
+              <span class="px-2 py-0.5 rounded-md bg-cream border border-sand text-muted text-xs">${escapeHtml(getSplitLabel(split))}</span>
+              <span class="text-sm font-medium text-ink">${escapeHtml(e.note)}</span>
+            </div>
+            <div class="text-xs text-muted mt-0.5">≈ NT$ ${fmtNum(toTwd(e.amount, e.currency))}</div>
+          </div>
+          <div class="flex items-center gap-3 shrink-0">
+            <span class="px-2.5 py-1 rounded-lg font-bold text-sm ${curBadgeClass}">${fmtNum(e.amount)} ${escapeHtml(e.currency)}</span>
+            <button type="button" onclick="deleteExpense('${e.id}')" class="text-xs text-muted hover:text-terracotta">刪除</button>
+          </div>
+        </div>
+      `;
+      }).join('');
+    }
+
+    function setExpenseCat(c) {
+      state.expenseCat = c;
+      renderExpenses();
+    }
+
+    function deleteExpense(id) {
+      state.expenses = state.expenses.filter(e => e.id !== id);
+      saveJSON(STORAGE_KEYS.expenses, state.expenses);
+      renderExpenses();
+    }
+
+    async function refreshLiveRates() {
+      const badge = document.getElementById('rateStatusBadge');
+      badge.textContent = '更新中...';
+      try {
+        const res = await fetch('https://open.er-api.com/v6/latest/TWD');
+        const data = await res.json();
+        if (data && data.rates && data.rates.VND && data.rates.IDR) {
+          state.rates.vnd = Math.round(data.rates.VND * 100) / 100;
+          state.rates.idr = Math.round(data.rates.IDR * 100) / 100;
+          state.rates.label = `即時匯率 (${new Date().toLocaleDateString('zh-Hant-TW')})`;
+          saveJSON(STORAGE_KEYS.rates, state.rates);
+          renderExpenses();
+        } else {
+          badge.textContent = '更新失敗，維持原匯率';
+        }
+      } catch (e) {
+        badge.textContent = '網路限制，維持原匯率';
+      }
+    }
+
+    function copyExpensesSummary() {
+      const total = state.expenses.reduce((acc, e) => acc + toTwd(e.amount, e.currency), 0);
+      const settle = calcSettlement();
+      const diffAbs = Math.round(Math.abs(settle.guNet));
+      const settleLine = diffAbs < 1
+        ? '結算結果：目前結清，互不相欠'
+        : settle.guNet > 0
+          ? `結算結果：陳 應給 顧 NT$ ${fmtNum(diffAbs)}`
+          : `結算結果：顧 應給 陳 NT$ ${fmtNum(diffAbs)}`;
+      const lines = [
+        '📊 2027 越峇雙城之旅｜旅費摘要',
+        `折合台幣總計：NT$ ${fmtNum(total)}`,
+        `顧：已墊付 NT$ ${fmtNum(settle.paidGu)} / 應負擔 NT$ ${fmtNum(settle.shareGu)}`,
+        `陳：已墊付 NT$ ${fmtNum(settle.paidChen)} / 應負擔 NT$ ${fmtNum(settle.shareChen)}`,
+        settleLine,
+        '---',
+        ...state.expenses.map(e => `${e.day} [${e.cat}] ${e.note}（${e.payer || '顧'}墊付｜${getSplitLabel(e.split || '均分')}）：${fmtNum(e.amount)} ${e.currency} (≈ NT$ ${fmtNum(toTwd(e.amount, e.currency))})`)
+      ];
+      const text = lines.join('\n');
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      const btn = document.getElementById('copyExpensesBtn');
+      const orig = btn.textContent;
+      btn.textContent = '✓ 已複製摘要！';
+      setTimeout(() => { btn.textContent = orig; }, 1800);
+    }
+
+    // ---------- Render: Packing List ----------
+    function renderPacking() {
+      const done = state.packing.filter(p => p.done).length;
+      document.getElementById('packingProgress').textContent = `已完成 ${done} / ${state.packing.length}`;
+
+      const groups = {};
+      state.packing.forEach(p => {
+        if (!groups[p.cat]) groups[p.cat] = [];
+        groups[p.cat].push(p);
+      });
+
+      const container = document.getElementById('packingContainer');
+      container.innerHTML = Object.entries(groups).map(([cat, items]) => `
+        <div class="bg-white rounded-2xl border border-sand p-5 editorial-shadow">
+          <h3 class="font-serif text-lg font-bold text-forest mb-3">${escapeHtml(cat)}</h3>
+          <ul class="space-y-2.5">
+            ${items.map(p => `
+              <li class="flex items-center justify-between gap-2">
+                <label class="flex items-center gap-2.5 cursor-pointer flex-1 min-w-0">
+                  <input type="checkbox" ${p.done ? 'checked' : ''} onchange="togglePacking('${p.id}')" class="w-4 h-4 accent-forest rounded" />
+                  <span class="text-sm ${p.done ? 'line-through text-muted' : 'text-ink'}">${escapeHtml(p.text)}</span>
+                </label>
+                <button type="button" onclick="deletePacking('${p.id}')" class="text-xs text-muted hover:text-terracotta shrink-0">✕</button>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function togglePacking(id) {
+      const p = state.packing.find(x => x.id === id);
+      if (p) {
+        p.done = !p.done;
+        saveJSON(STORAGE_KEYS.packing, state.packing);
+        renderPacking();
+      }
+    }
+
+    function deletePacking(id) {
+      state.packing = state.packing.filter(x => x.id !== id);
+      saveJSON(STORAGE_KEYS.packing, state.packing);
+      renderPacking();
+    }
+
+    // ---------- Export / Import Backup ----------
+    function exportBackup() {
+      const payload = {
+        itinerary: state.itinerary,
+        wishlist: state.wishlist,
+        reminders: state.reminders,
+        expenses: state.expenses,
+        rates: state.rates,
+        packing: state.packing,
+        baliShopping: state.baliShopping,
+        hcmcShopping: state.hcmcShopping
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `trip2027-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function importBackup(file) {
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const data = JSON.parse(ev.target.result);
+          if (Array.isArray(data.itinerary)) state.itinerary = data.itinerary;
+          if (Array.isArray(data.wishlist)) state.wishlist = data.wishlist;
+          if (Array.isArray(data.reminders)) state.reminders = data.reminders;
+          if (Array.isArray(data.expenses)) state.expenses = data.expenses;
+          if (data.rates) state.rates = data.rates;
+          if (Array.isArray(data.packing)) state.packing = data.packing;
+          if (Array.isArray(data.baliShopping)) state.baliShopping = data.baliShopping;
+          if (Array.isArray(data.hcmcShopping)) state.hcmcShopping = data.hcmcShopping;
+          saveJSON(STORAGE_KEYS.itinerary, state.itinerary);
+          saveJSON(STORAGE_KEYS.wishlist, state.wishlist);
+          saveJSON(STORAGE_KEYS.reminders, state.reminders);
+          saveJSON(STORAGE_KEYS.expenses, state.expenses);
+          saveJSON(STORAGE_KEYS.rates, state.rates);
+          saveJSON(STORAGE_KEYS.packing, state.packing);
+          saveJSON(STORAGE_KEYS.baliShopping, state.baliShopping);
+          saveJSON(STORAGE_KEYS.hcmcShopping, state.hcmcShopping);
+          renderAll();
+        } catch (err) {
+          openEditorModal({
+            title: '匯入失敗',
+            saveLabel: '確定',
+            fieldsHtml: `<p class="text-sm text-muted">JSON 檔案格式有誤，請確認後重試。</p>`,
+            onSubmit: () => {}
+          });
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function renderAll() {
+      renderDayPills();
+      renderItinerary();
+      renderFlightsAndHotels();
+      renderCountdown();
+      renderReminders();
+      renderBaliShopping();
+      renderHcmcShopping();
+      renderVenues();
+      renderExpenses();
+      renderPacking();
+    }
+
+    // ---------- Event Listeners & Init ----------
+    document.addEventListener('DOMContentLoaded', () => {
+      // Passcode Lock Screen logic (預設密碼已修改為 02210423)
+      const ACCESS_PASSCODE = '02210423';
+      const LOCK_KEY = 'trip2027_unlocked_v2';
+      const lockScreen = document.getElementById('lockScreen');
+      const lockForm = document.getElementById('lockForm');
+      const lockInput = document.getElementById('lockInput');
+      const lockError = document.getElementById('lockError');
+
+      if (localStorage.getItem(LOCK_KEY) === 'true') {
+        lockScreen.classList.add('hidden');
+      } else {
+        document.body.classList.add('overflow-hidden');
+      }
+
+      lockForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (lockInput.value.trim() === ACCESS_PASSCODE) {
+          localStorage.setItem(LOCK_KEY, 'true');
+          lockScreen.classList.add('hidden');
+          document.body.classList.remove('overflow-hidden');
+        } else {
+          lockError.classList.remove('hidden');
+          lockInput.value = '';
+          lockInput.focus();
+        }
+      });
+
+      document.querySelectorAll('.main-tab').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      document.getElementById('prevDayBtn').addEventListener('click', () => {
+        if (state.selectedDay > 1) selectDay(state.selectedDay - 1);
+      });
+      document.getElementById('nextDayBtn').addEventListener('click', () => {
+        if (state.selectedDay < state.itinerary.length) selectDay(state.selectedDay + 1);
+      });
+
+      const editBtn = document.getElementById('toggleEditModeBtn');
+      editBtn.addEventListener('click', () => {
+        state.editMode = !state.editMode;
+        editBtn.textContent = state.editMode ? '✏️ 編輯模式：開' : '✏️ 編輯模式：關';
+        document.getElementById('editModeBanner').classList.toggle('hidden', !state.editMode);
+        renderItinerary();
+      });
+
+      document.getElementById('resetItineraryBtn').addEventListener('click', () => {
+        openEditorModal({
+          title: '還原預設行程',
+          saveLabel: '確定還原',
+          fieldsHtml: `<p class="text-sm text-muted">這將清除您手動編輯過的每日行程，恢復成預設版本。確定要還原嗎？</p>`,
+          onSubmit: () => {
+            state.itinerary = JSON.parse(JSON.stringify(ITINERARY));
+            saveJSON(STORAGE_KEYS.itinerary, state.itinerary);
+            renderDayPills();
+            renderItinerary();
+          }
+        });
+      });
+
+      document.getElementById('exportDataBtn').addEventListener('click', exportBackup);
+      document.getElementById('importDataInput').addEventListener('change', (e) => {
+        if (e.target.files && e.target.files[0]) importBackup(e.target.files[0]);
+        e.target.value = '';
+      });
+
+      document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+      document.getElementById('lightboxModal').addEventListener('click', (e) => {
+        if (e.target.id === 'lightboxModal') closeLightbox();
+      });
+
+      document.getElementById('editorModalClose').addEventListener('click', closeEditorModal);
+      document.getElementById('editorModalCancel').addEventListener('click', closeEditorModal);
+      document.getElementById('editorModal').addEventListener('click', (e) => {
+        if (e.target.id === 'editorModal') closeEditorModal();
+      });
+      document.getElementById('editorModalForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (editorSubmitHandler) editorSubmitHandler(new FormData(e.target));
+        closeEditorModal();
+      });
+
+      document.getElementById('reminderForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const date = document.getElementById('remDateInput').value.trim();
+        const text = document.getElementById('remTextInput').value.trim();
+        if (!text) return;
+        state.reminders.push({ id: 'r' + Date.now(), date, text, done: false });
+        saveJSON(STORAGE_KEYS.reminders, state.reminders);
+        e.target.reset();
+        renderReminders();
+      });
+
+      document.getElementById('baliShopForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cat = document.getElementById('baliShopCatInput').value;
+        const text = document.getElementById('baliShopTextInput').value.trim();
+        if (!text) return;
+        state.baliShopping.push({ id: 'bs' + Date.now(), cat, text, done: false });
+        saveJSON(STORAGE_KEYS.baliShopping, state.baliShopping);
+        document.getElementById('baliShopTextInput').value = '';
+        renderBaliShopping();
+      });
+
+      document.getElementById('hcmcShopForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cat = document.getElementById('hcmcShopCatInput').value;
+        const text = document.getElementById('hcmcShopTextInput').value.trim();
+        if (!text) return;
+        state.hcmcShopping.push({ id: 'hs' + Date.now(), cat, text, done: false });
+        saveJSON(STORAGE_KEYS.hcmcShopping, state.hcmcShopping);
+        document.getElementById('hcmcShopTextInput').value = '';
+        renderHcmcShopping();
+      });
+
+      document.getElementById('expenseForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        state.expenses.unshift({
+          id: 'e' + Date.now(),
+          day: document.getElementById('expDay').value,
+          cat: document.getElementById('expCat').value,
+          currency: document.getElementById('expCurrency').value,
+          amount: Number(document.getElementById('expAmount').value),
+          payer: document.getElementById('expPayer').value,
+          split: document.getElementById('expSplit').value,
+          note: document.getElementById('expNote').value.trim()
+        });
+        saveJSON(STORAGE_KEYS.expenses, state.expenses);
+        document.getElementById('expAmount').value = '';
+        document.getElementById('expNote').value = '';
+        renderExpenses();
+      });
+
+      document.getElementById('rateVndInput').addEventListener('change', (e) => {
+        state.rates.vnd = Number(e.target.value) || 790;
+        state.rates.label = '自訂匯率';
+        saveJSON(STORAGE_KEYS.rates, state.rates);
+        renderExpenses();
+      });
+      document.getElementById('rateIdrInput').addEventListener('change', (e) => {
+        state.rates.idr = Number(e.target.value) || 495;
+        state.rates.label = '自訂匯率';
+        saveJSON(STORAGE_KEYS.rates, state.rates);
+        renderExpenses();
+      });
+      document.getElementById('refreshRatesBtn').addEventListener('click', refreshLiveRates);
+      document.getElementById('copyExpensesBtn').addEventListener('click', copyExpensesSummary);
+
+      // Quick Shopping Currency Converter logic
+      const calcTwdEl = document.getElementById('calcTwd');
+      const calcVndEl = document.getElementById('calcVnd');
+      const calcIdrEl = document.getElementById('calcIdr');
+      function updateCalcFrom(source) {
+        const vndRate = Number(state.rates.vnd) || 790;
+        const idrRate = Number(state.rates.idr) || 495;
+        const raw = source === 'TWD' ? calcTwdEl.value : source === 'VND' ? calcVndEl.value : calcIdrEl.value;
+        if (raw === '' || Number(raw) < 0) {
+          calcTwdEl.value = '';
+          calcVndEl.value = '';
+          calcIdrEl.value = '';
+          return;
+        }
+        const val = Number(raw);
+        let twd = 0;
+        if (source === 'TWD') twd = val;
+        else if (source === 'VND') twd = val / vndRate;
+        else twd = val / idrRate;
+
+        if (source !== 'TWD') calcTwdEl.value = Math.round(twd * 100) / 100;
+        if (source !== 'VND') calcVndEl.value = Math.round(twd * vndRate);
+        if (source !== 'IDR') calcIdrEl.value = Math.round(twd * idrRate);
+      }
+      calcTwdEl.addEventListener('input', () => updateCalcFrom('TWD'));
+      calcVndEl.addEventListener('input', () => updateCalcFrom('VND'));
+      calcIdrEl.addEventListener('input', () => updateCalcFrom('IDR'));
+      document.querySelectorAll('.quick-calc-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cur = btn.dataset.cur;
+          const amt = btn.dataset.amt;
+          if (cur === 'VND') {
+            calcVndEl.value = amt;
+            updateCalcFrom('VND');
+          } else if (cur === 'IDR') {
+            calcIdrEl.value = amt;
+            updateCalcFrom('IDR');
+          }
+        });
+      });
+      document.getElementById('clearCalcBtn').addEventListener('click', () => {
+        calcTwdEl.value = '';
+        calcVndEl.value = '';
+        calcIdrEl.value = '';
+      });
+
+      document.getElementById('packingForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cat = document.getElementById('packCatInput').value;
+        const text = document.getElementById('packTextInput').value.trim();
+        if (!text) return;
+        state.packing.push({ id: 'p' + Date.now(), cat, text, done: false });
+        saveJSON(STORAGE_KEYS.packing, state.packing);
+        document.getElementById('packTextInput').value = '';
+        renderPacking();
+      });
+
+      switchTab('itinerary');
+      renderAll();
+    });
+  </script>
+</body>
+</html>
