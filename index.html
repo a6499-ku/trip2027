@@ -82,16 +82,20 @@
   <header class="relative bg-forest text-cream overflow-hidden">
     <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,#C86D51,transparent_55%)]"></div>
     <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 text-center">
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm tracking-widest uppercase mb-4">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm tracking-widest uppercase mb-4">
         <span>2027.01.24 – 02.04</span>
         <span class="opacity-60">•</span>
         <span>12 天 11 夜</span>
+        <span class="opacity-60">•</span>
+        <span id="cloudSyncBadge" class="inline-flex items-center gap-1.5 text-amber-200 font-semibold normal-case tracking-normal">
+          <span class="w-2 h-2 rounded-full bg-amber-300 animate-pulse"></span>雲端連線中...
+        </span>
       </div>
       <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-wide mb-3">
         越峇雙城之旅
       </h1>
       <p class="text-cream/80 text-sm sm:text-base max-w-xl mx-auto">
-        胡志明市 × 峇里島 × 東爪哇伊真火山 — 度假編輯風互動行程手冊
+        胡志明市 × 峇里島 × 東爪哇伊真火山 — 顧 ＆ 陳 雲端即時共同編輯手冊
       </p>
     </div>
   </header>
@@ -607,10 +611,22 @@
   </div>
 
   <footer class="max-w-6xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-sand text-center text-xs text-muted">
-    2027 越峇雙城之旅｜12天11夜行程手冊 • 所有勾選、記帳與自訂項目皆自動儲存於本機瀏覽器
+    2027 越峇雙城之旅｜12天11夜行程手冊 • 支援多人即時雲端同步（顧 ＆ 陳 共同編輯）
   </footer>
 
   <script>
+    // ---------- Cloud Sync Bridge ----------
+    window.cloudSave = null;
+    window.cloudReady = false;
+    function setSyncStatus(statusText, tone = 'ok') {
+      const badge = document.getElementById('cloudSyncBadge');
+      if (!badge) return;
+      const dotColor = tone === 'ok' ? 'bg-emerald-400' : tone === 'sync' ? 'bg-amber-300 animate-pulse' : 'bg-rose-400';
+      const textColor = tone === 'ok' ? 'text-emerald-200' : tone === 'sync' ? 'text-amber-200' : 'text-rose-200';
+      badge.className = `inline-flex items-center gap-1.5 ${textColor} font-semibold normal-case tracking-normal`;
+      badge.innerHTML = `<span class="w-2 h-2 rounded-full ${dotColor}"></span>${statusText}`;
+    }
+
     // ---------- Helper Utilities ----------
     const FALLBACK_SVG = (label) => {
       const safe = String(label || 'Travel Photo').replace(/[<>&"']/g, '');
@@ -643,6 +659,9 @@
 
     function saveJSON(key, value) {
       try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+      if (typeof window.cloudSave === 'function') {
+        window.cloudSave(key, value);
+      }
     }
 
     function escapeHtml(str) {
@@ -2278,6 +2297,109 @@
       switchTab('itinerary');
       renderAll();
     });
+  </script>
+
+  <!-- Firebase Realtime Collaborative Sync -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const KEY_TO_STATE = {
+      [STORAGE_KEYS.itinerary]: 'itinerary',
+      [STORAGE_KEYS.wishlist]: 'wishlist',
+      [STORAGE_KEYS.reminders]: 'reminders',
+      [STORAGE_KEYS.expenses]: 'expenses',
+      [STORAGE_KEYS.rates]: 'rates',
+      [STORAGE_KEYS.packing]: 'packing',
+      [STORAGE_KEYS.baliShopping]: 'baliShopping',
+      [STORAGE_KEYS.hcmcShopping]: 'hcmcShopping'
+    };
+
+    (async function initCloudSync() {
+      try {
+        if (typeof __firebase_config === 'undefined') {
+          setSyncStatus('本機模式（未偵測到雲端設定）', 'err');
+          return;
+        }
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'trip2027-default';
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        const user = auth.currentUser;
+        if (!user) {
+          setSyncStatus('雲端驗證失敗', 'err');
+          return;
+        }
+
+        // Shared collaborative document under RULE 1 public path
+        const sharedDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'trip2027_shared', 'main');
+
+        // Upload helper with serialization for safety
+        window.cloudSave = async (key, value) => {
+          const field = KEY_TO_STATE[key];
+          if (!field || !auth.currentUser) return;
+          try {
+            setSyncStatus('同步儲存中...', 'sync');
+            await setDoc(sharedDocRef, {
+              [field]: JSON.stringify(value),
+              updatedAt: Date.now()
+            }, { merge: true });
+            setSyncStatus('雲端已同步', 'ok');
+          } catch (err) {
+            console.error('Cloud save error:', err);
+            setSyncStatus('同步失敗', 'err');
+          }
+        };
+
+        // Listen for real-time updates from any collaborator
+        onSnapshot(sharedDocRef, (snap) => {
+          if (!snap.exists()) {
+            // Seed initial cloud state on first run
+            const seed = { updatedAt: Date.now() };
+            Object.entries(KEY_TO_STATE).forEach(([storageKey, field]) => {
+              seed[field] = JSON.stringify(state[field]);
+            });
+            setDoc(sharedDocRef, seed, { merge: true }).catch((e) => console.error(e));
+            setSyncStatus('雲端已連線（已建立共用資料）', 'ok');
+            return;
+          }
+
+          const data = snap.data() || {};
+          let changed = false;
+          Object.entries(KEY_TO_STATE).forEach(([storageKey, field]) => {
+            if (typeof data[field] === 'string') {
+              try {
+                const parsed = JSON.parse(data[field]);
+                if (JSON.stringify(parsed) !== JSON.stringify(state[field])) {
+                  state[field] = parsed;
+                  try { localStorage.setItem(storageKey, data[field]); } catch (e) {}
+                  changed = true;
+                }
+              } catch (e) {}
+            }
+          });
+          if (changed) {
+            renderAll();
+          }
+          setSyncStatus('雲端即時同步中', 'ok');
+        }, (err) => {
+          console.error('Cloud snapshot error:', err);
+          setSyncStatus('雲端連線中斷', 'err');
+        });
+      } catch (e) {
+        console.error('Cloud init error:', e);
+        setSyncStatus('本機模式', 'err');
+      }
+    })();
   </script>
 </body>
 </html>
